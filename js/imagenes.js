@@ -51,6 +51,9 @@ const IMAGENES_POR_HALLAZGO = {
   "h-2026-11-gallup-ia-tiempo": { foto: "photo-1770171323762-7b9a517a7094", autor: "Zach M" },
   "h-2026-11-microsoft-ia-sistema": { foto: "photo-1706466614967-f4f14a3d9d08", autor: "Neeqolah Creative Works" },
   "h-2026-11-workshop-comunicacion-interna": { foto: "photo-1600880292089-90a7e086ee0c", autor: "krakenimages" },
+  // Fotos fijadas el 30-nov-2026.
+  "h-2026-11-accenture-consumo-local": { foto: "photo-1601598853072-3969239a6b9e", autor: "Eduardo Soares" },
+  "h-2026-11-mckinsey-hr-monitor": { foto: "photo-1633311905139-7b6088a69e33", autor: "Jackson Sophat" },
 };
 
 // Grupos de fotos por industria y por tema (para hallazgos nuevos).

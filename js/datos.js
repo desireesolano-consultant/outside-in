@@ -2975,6 +2975,164 @@ const HALLAZGOS = [
     lecturaEstado: "pendiente",
     estado: "PUBLICADO",
   },
+  {
+    // El PDF no trae día de publicación: se usa la fecha del anuncio de Accenture (18-nov-2026).
+    id: "h-2026-11-accenture-consumo-local",
+    industria: "consumo_masivo",
+    tema: null,
+    subtema: null,
+    esEjemplo: false,
+    publicado: "2026-11-30",
+    fecha: "2026-11-18",
+    anio: "2026",
+    fuente: "Accenture",
+    estudio_es: "Accenture Life Trends 2027: las contradicciones de las personas",
+    estudio_en: "Accenture Life Trends 2027: Walking Contradictions",
+    link: "https://www.accenture.com/content/dam/accenture/final/accenture-com/document-fy27/q1/LifeTrends-FY27-Report.pdf",
+    region_es: "Global (26 países, incluidos Argentina, Brasil, Canadá, Colombia, EE.UU. y México)",
+    region_en: "Global (26 countries, including Argentina, Brazil, Canada, Colombia, Mexico and the U.S.)",
+    hallazgo_es: "En el último año, 60% de los consumidores de 26 países llevó sus compras de supermercado a lo local",
+    hallazgo_en: "In the past year, 60% of consumers in 26 countries shifted their grocery shopping toward local products",
+    dato_clave_es: "En el último año, 60% de los consumidores de 26 países desplazó sus compras de supermercado hacia productos y empresas locales, una proporción que llega a 64% en Europa. Para las compañías de consumo masivo, significa que el arraigo local de la marca pasa a formar parte de lo que el consumidor evalúa al comprar.",
+    dato_clave_en: "In the past year, 60% of consumers in 26 countries shifted their grocery purchases toward local products and companies, a share that reaches 64% in Europe. For consumer goods companies, it means a brand's local roots are becoming part of what consumers weigh when they buy.",
+    contexto_es: "Vigésima edición del informe anual de tendencias de consumo de Accenture. Encuesta en línea a 28,209 consumidores de 26 países realizada en agosto de 2026, complementada con alrededor de 100 entrevistas en profundidad en 11 países y con análisis de conversaciones en redes sociales. Países encuestados: Alemania, Argentina, Australia, Brasil, Canadá, China, Colombia, Emiratos Árabes Unidos, España, Estados Unidos, Filipinas, Francia, India, Indonesia, Irlanda, Italia, Japón, Malasia, México, Nigeria, Polonia, Reino Unido, Singapur, Sudáfrica, Suecia y Vietnam (4,035 encuestados de América Latina). El informe no indica el día de publicación; se usa la fecha del anuncio de Accenture, 18 de noviembre de 2026.",
+    contexto_en: "Twentieth edition of Accenture's annual consumer trends report. Online survey of 28,209 consumers in 26 countries conducted in August 2026, complemented by about 100 in-depth interviews in 11 countries and by analysis of social media conversations. Countries surveyed: Argentina, Australia, Brazil, Canada, China, Colombia, France, Germany, India, Indonesia, Ireland, Italy, Japan, Malaysia, Mexico, Nigeria, the Philippines, Poland, Singapore, South Africa, Spain, Sweden, the United Arab Emirates, the United Kingdom, the United States and Vietnam (4,035 respondents in Latin America). The report does not state a publication day; the date used is that of Accenture's announcement, November 18, 2026.",
+    puntos_es: [
+      "**Lo local gana espacio en la compra diaria.** En el último año, 60% de los consumidores desplazó sus compras de supermercado hacia productos y empresas locales; en Europa la proporción llega a 64%.",
+      "**El empleo local se vuelve una condición para operar.** 63% de los consumidores considera que las empresas deben ganarse el derecho a operar creando empleo local.",
+      "**El consumidor reconoce cuándo una marca entiende su cultura.** 62% de los consumidores afirma que distingue cuándo una marca entiende de verdad su cultura y cuándo solo aparenta hacerlo; en América Latina la proporción sube a 66%.",
+      "**Los contenidos digitales pierden relevancia.** 50% de los consumidores siente que el contenido de sus redes sociales es cada vez menos relevante.",
+      "**El ingreso ya no depende de un solo empleo.** 67% de los consumidores generó ingresos fuera de su empleo principal en el último año, y 63% considera financieramente riesgoso depender de un solo trabajo.",
+      "**La IA ya se usa para emprender.** 15% de los consumidores usó herramientas de IA para crear un producto o servicio para vender en el último año; entre quienes tienen un segundo empleo o un negocio propio, la proporción sube a 27%."
+    ],
+    puntos_en: [
+      "**Local gains ground in everyday shopping.** In the past year, 60% of consumers shifted their grocery purchases toward local products and companies; in Europe the share reaches 64%.",
+      "**Local jobs are becoming a condition to operate.** 63% of consumers believe companies should earn the right to operate by creating local jobs.",
+      "**Consumers recognize when a brand understands their culture.** 62% of consumers say they can tell when a brand genuinely understands their culture and when it is only performing that understanding; in Latin America the share rises to 66%.",
+      "**Digital content is losing relevance.** 50% of consumers feel that their social media feeds are becoming less relevant.",
+      "**Income no longer depends on a single job.** 67% of consumers made money beyond their main job in the past year, and 63% consider it financially risky to rely on a single job.",
+      "**AI is already used to start businesses.** 15% of consumers used AI tools to create a product or service to sell in the past year; among those with a second job or their own business, the share rises to 27%."
+    ],
+    articulo_es: {
+      bajada: "El consumidor premia a las marcas con arraigo local y una comprensión real de su cultura, mientras que pierde interés en los contenidos genéricos.",
+      parrafos: [
+        "El consumidor vuelve la mirada hacia lo local. El informe Life Trends 2027 de Accenture, basado en una encuesta a 28,209 consumidores de 26 países realizada en agosto de 2026, muestra que 60% desplazó sus compras de supermercado hacia productos y empresas locales en el último año. En Europa la proporción llega a 64%. Este cambio ocurre en la compra más frecuente de los hogares, el terreno central del consumo masivo.",
+        "La evidencia va más allá del producto. 63% de los consumidores considera que las empresas deben ganarse el derecho a operar creando empleo local, y 62% afirma que distingue cuándo una marca entiende de verdad su cultura y cuándo solo aparenta hacerlo. En América Latina, esa capacidad de distinguir sube a 66%. Es decir, el consumidor evalúa a la empresa por lo que aporta al lugar donde vende, no solo por lo que ofrece.",
+        "El matiz está en los canales digitales: 50% de los consumidores siente que el contenido de sus redes sociales es cada vez menos relevante. Es decir, la cercanía que el consumidor valora en la compra no se construye con contenido genérico. A esto se suma un consumidor que diversifica sus ingresos: 67% generó dinero fuera de su empleo principal en el último año.",
+        "Para las empresas de consumo masivo, lo que está en juego es la preferencia en la compra diaria. Una marca percibida como ajena a la comunidad, o que solo aparenta entender su cultura, puede competir en desventaja frente a alternativas locales. Además, la pérdida de relevancia de los contenidos digitales reduce el efecto de la comunicación genérica.",
+        "En conjunto, el estudio describe un consumidor que pide pruebas concretas de compromiso local: empleo y una comprensión real de su cultura. Para las marcas globales, el desafío es demostrar ese compromiso en cada mercado donde operan."
+      ]
+    },
+    articulo_en: {
+      bajada: "Consumers reward brands with local roots and a genuine understanding of their culture, while losing interest in generic content.",
+      parrafos: [
+        "Consumers are turning toward the local. Accenture's Life Trends 2027 report, based on a survey of 28,209 consumers in 26 countries conducted in August 2026, shows that 60% shifted their grocery purchases toward local products and companies in the past year. In Europe the share reaches 64%. This shift is happening in households' most frequent purchase, the core of the consumer goods business.",
+        "The evidence goes beyond the product. 63% of consumers believe companies should earn the right to operate by creating local jobs, and 62% say they can tell when a brand genuinely understands their culture and when it is only performing that understanding. In Latin America, that ability rises to 66%. In other words, consumers judge a company by what it contributes to the place where it sells, not only by what it offers.",
+        "The nuance lies in digital channels: 50% of consumers feel their social media feeds are becoming less relevant. In other words, the closeness consumers value when they shop is not built with generic content. On top of this, consumers are diversifying their income: 67% made money beyond their main job in the past year.",
+        "For consumer goods companies, what is at stake is preference in everyday shopping. A brand seen as detached from the community, or as only performing an understanding of its culture, can compete at a disadvantage against local alternatives. In addition, the declining relevance of digital content reduces the effect of generic communication.",
+        "Taken together, the study describes consumers who ask for concrete proof of local commitment: jobs and a genuine understanding of their culture. For global brands, the challenge is to demonstrate that commitment in every market where they operate."
+      ]
+    },
+    cita: {
+      original: "With our key customers and our employees, nothing replaces real one-to-one relationships.",
+      traduccion_es: "Con nuestros clientes clave y con nuestros empleados, nada reemplaza las relaciones reales, de persona a persona.",
+      autor_es: "Isabelle Minneci, directora adjunta de Recursos Humanos de L'Oréal, en Accenture Life Trends 2027",
+      autor_en: "Isabelle Minneci, Deputy Chief Human Resources Officer, L'Oréal, in Accenture Life Trends 2027"
+    },
+    preguntas_es: [
+      "¿Qué evidencia concreta de compromiso local (empleo, proveedores, presencia en la comunidad) puede mostrar la empresa en cada mercado?",
+      "¿Cómo se verifica que la comunicación de la marca refleja la cultura de cada país y no solo la aparenta?",
+      "¿Qué parte del presupuesto de comunicación sigue destinada a contenidos genéricos que el consumidor percibe como poco relevantes?"
+    ],
+    preguntas_en: [
+      "What concrete evidence of local commitment (jobs, suppliers, presence in the community) can the company show in each market?",
+      "How does the company verify that its brand communication reflects each country's culture rather than only performing it?",
+      "What share of the communication budget is still allocated to generic content that consumers see as less relevant?"
+    ],
+    implicancia_es: null,
+    implicancia_en: null,
+    lecturaEstado: "pendiente",
+    estado: "PUBLICADO",
+  },
+  {
+    id: "h-2026-11-mckinsey-hr-monitor",
+    industria: null,
+    tema: "ia_personas",
+    subtema: "Rediseño de roles y habilidades",
+    esEjemplo: false,
+    publicado: "2026-11-30",
+    archivo: true, // estudio de archivo: no lleva "Nuevo" ni encabeza la portada
+    fecha: "2026-06-08",
+    anio: "2026",
+    fuente: "McKinsey & Company",
+    estudio_es: "HR Monitor 2026: un punto de inflexión para la función de personas",
+    estudio_en: "HR Monitor 2026: A turning point for the people function",
+    link: "https://www.mckinsey.com/~/media/mckinsey/business%20functions/people%20and%20organization/our%20insights/hr%20monitor%202026%20a%20turning%20point%20for%20the%20people%20function/hr-monitor-2026-a-turning-point-for-the-people-function_vf.pdf",
+    region_es: "Europa (8 países), EE.UU. y China",
+    region_en: "Europe (8 countries), the U.S. and China",
+    hallazgo_es: "Solo 11% de las empresas proyecta su personal a tres años o más, según recursos humanos",
+    hallazgo_en: "Only 11% of companies forecast workforce needs three or more years ahead, HR professionals report",
+    dato_clave_es: "Si bien 62% de los profesionales de recursos humanos indica que su empresa planifica su personal en toda la organización, solo 11% dice que lo proyecta a tres años o más. Para las organizaciones, significa decidir sobre el talento sin un horizonte de mediano plazo, cuando hasta 30% de las horas de trabajo actuales podría automatizarse, según McKinsey.",
+    dato_clave_en: "While 62% of HR professionals say their company conducts organization-wide workforce planning, only 11% say it forecasts needs three or more years ahead. For organizations, it means making talent decisions without a medium-term horizon, at a time when up to 30% of current work hours could be automated, according to McKinsey.",
+    contexto_es: "Encuesta comparativa anual de McKinsey sobre tendencias del personal y de la función de recursos humanos. Encuestó a 1,303 profesionales de recursos humanos y 5,501 empleados de 10 países: Alemania, Bélgica, España, Francia, Italia, Países Bajos, Polonia y Reino Unido, con datos comparativos de Estados Unidos (141 profesionales de recursos humanos) y China. Trabajo de campo: enero de 2026. Publicación: 8 de junio de 2026. McKinsey advierte que las comparaciones con 2025 son orientativas, porque cambiaron los países incluidos.",
+    contexto_en: "McKinsey's annual benchmark survey of workforce and HR trends. It surveyed 1,303 HR professionals and 5,501 employees in 10 countries: Belgium, France, Germany, Italy, the Netherlands, Poland, Spain and the United Kingdom, with comparative data from the United States (141 HR professionals) and China. Fieldwork: January 2026. Published: June 8, 2026. McKinsey notes that comparisons with 2025 are directional only, since country coverage changed.",
+    puntos_es: [
+      "**La planificación del personal mira al corto plazo.** 62% de los profesionales de recursos humanos indica que su empresa planifica su personal en toda la organización, pero solo 11% lo hace con un horizonte de tres años o más.",
+      "**La brecha de habilidades se reduce, aunque persiste.** Según los profesionales de recursos humanos, 23% de los empleados carece de al menos parte de las habilidades que exige su puesto actual, nueve puntos porcentuales menos que el año anterior.",
+      "**Las empresas ordenan sus habilidades.** 85% de las organizaciones tiene un catálogo de habilidades (un mapa de las capacidades que necesita), frente a 78% en 2025.",
+      "**La formación y la retroalimentación no llegan a todos.** 24% de los empleados no participó en ninguna capacitación, y más de la mitad recibe retroalimentación sobre su desempeño una vez al año o nunca.",
+      "**La remuneración es el principal motivo para cambiar de empleo.** 47% de los empleados menciona la remuneración y los beneficios como motivo para cambiar de trabajo, el primero de la lista; la estabilidad laboral es el tercero, con 36%.",
+      "**Cubrir vacantes sigue siendo difícil.** Las empresas no logran cubrir 11.6% de sus vacantes, según sus responsables de recursos humanos (11% en 2025), y el tiempo mediano de contratación es de 70 días."
+    ],
+    puntos_en: [
+      "**Workforce planning looks at the short term.** 62% of HR professionals say their company conducts organization-wide workforce planning, but only 11% do so with a horizon of three years or more.",
+      "**The skills gap narrows but persists.** According to HR professionals, 23% of employees lack at least some of the skills their current role requires, nine percentage points less than the previous year.",
+      "**Companies are organizing their skills.** 85% of organizations have a skills taxonomy (a map of the capabilities they need), up from 78% in 2025.",
+      "**Training and feedback do not reach everyone.** 24% of employees took part in no training at all, and more than half receive feedback on their performance once a year or not at all.",
+      "**Pay is the main reason to change jobs.** 47% of employees cite pay and benefits as a reason to change jobs, the top item on the list; job security ranks third, at 36%.",
+      "**Filling vacancies remains difficult.** Companies are unable to fill 11.6% of their vacancies, according to their HR leaders (11% in 2025), and the median time to hire is 70 days."
+    ],
+    articulo_es: {
+      bajada: "La función de personas se prepara para la IA con mejores herramientas, pero sin un horizonte de planificación que anticipe cómo cambiarán los puestos.",
+      parrafos: [
+        "La mayoría de las empresas planifica su personal, pero pocas lo hacen a mediano plazo. El HR Monitor 2026 de McKinsey encuestó en enero de 2026 a 1,303 profesionales de recursos humanos y 5,501 empleados de ocho países europeos, Estados Unidos y China. 62% de los profesionales de recursos humanos indica que su empresa planifica su personal en toda la organización, pero solo 11% proyecta sus necesidades a tres años o más.",
+        "La evidencia muestra avances en las herramientas de la función. 85% de las organizaciones ya tiene un catálogo de habilidades, frente a 78% en 2025. Además, según los responsables de recursos humanos, la proporción de empleados a los que les falta parte de las habilidades de su puesto bajó nueve puntos, a 23%. Sin embargo, cubrir vacantes sigue siendo difícil: 11.6% de las vacantes queda sin cubrir y el tiempo mediano de contratación es de 70 días.",
+        "El matiz aparece en la experiencia de los empleados. 24% no participó en ninguna capacitación y más de la mitad recibe retroalimentación sobre su desempeño una vez al año o nunca. Además, McKinsey observa que la función de personas sobrestima la participación en la formación y el valor que los empleados le dan al desarrollo. En cambio, subestima el peso de la relación con su jefe directo y sus compañeros.",
+        "Para el negocio, lo que está en juego es anticipar el efecto de la IA en los puestos. McKinsey estima que hasta 30% de las horas de trabajo actuales en Europa y Estados Unidos podría automatizarse. Sin una planificación a varios años, las decisiones sobre qué puestos cambian, qué habilidades se desarrollan y a quién se contrata se toman sobre la marcha.",
+        "El estudio describe una función de personas con mejores herramientas, pero con un horizonte corto. Para McKinsey, el desafío es que recursos humanos asuma un papel central en el diseño de la transformación, con la gestión del desempeño como motor del desarrollo de las personas."
+      ]
+    },
+    articulo_en: {
+      bajada: "The people function is preparing for AI with better tools, but without a planning horizon that anticipates how roles will change.",
+      parrafos: [
+        "Most companies plan their workforce, but few do so over the medium term. McKinsey's HR Monitor 2026 surveyed 1,303 HR professionals and 5,501 employees in eight European countries, the United States and China in January 2026. 62% of HR professionals say their company conducts organization-wide workforce planning, but only 11% forecast their needs three or more years ahead.",
+        "The evidence shows progress in the function's tools. 85% of organizations already have a skills taxonomy, up from 78% in 2025. In addition, according to HR leaders, the share of employees lacking some of the skills their role requires fell nine points, to 23%. However, filling vacancies remains difficult: 11.6% of vacancies go unfilled and the median time to hire is 70 days.",
+        "The nuance appears in employees' experience. 24% took part in no training at all and more than half receive feedback on their performance once a year or not at all. In addition, McKinsey observes that HR overestimates training participation and the importance employees assign to development. By contrast, it underestimates the weight of relationships with direct managers and colleagues.",
+        "For the business, what is at stake is anticipating AI's effect on roles. McKinsey estimates that up to 30% of current work hours in Europe and the United States could be automated. Without multi-year planning, decisions about which roles change, which skills are developed and whom to hire are made on the fly.",
+        "The study describes a people function with better tools but a short horizon. For McKinsey, the challenge is for HR to take a central role in designing the transformation, with performance management as a driver of people's development."
+      ]
+    },
+    cita: {
+      original: "Companies need to treat performance management as a core driver of employee development.",
+      traduccion_es: "Las empresas deben tratar la gestión del desempeño como un motor central del desarrollo de sus empleados.",
+      autor_es: "Informe HR Monitor 2026, McKinsey",
+      autor_en: "HR Monitor 2026 report, McKinsey"
+    },
+    preguntas_es: [
+      "¿Con qué horizonte planifica hoy la empresa sus necesidades de personal, y qué supuestos sobre la IA incluye esa planificación?",
+      "¿Qué proporción de los empleados recibe retroalimentación sobre su desempeño más de una vez al año?",
+      "¿Coincide lo que recursos humanos cree que valoran los empleados con lo que ellos mismos declaran?"
+    ],
+    preguntas_en: [
+      "Over what horizon does the company plan its workforce needs today, and what assumptions about AI does that planning include?",
+      "What share of employees receives feedback on their performance more than once a year?",
+      "Does what HR believes employees value match what employees themselves report?"
+    ],
+    implicancia_es: null,
+    implicancia_en: null,
+    lecturaEstado: "pendiente",
+    estado: "PUBLICADO",
+  },
 ];
 
 
