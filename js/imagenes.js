@@ -54,6 +54,9 @@ const IMAGENES_POR_HALLAZGO = {
   // Fotos fijadas el 30-nov-2026.
   "h-2026-11-accenture-consumo-local": { foto: "photo-1601598853072-3969239a6b9e", autor: "Eduardo Soares" },
   "h-2026-11-mckinsey-hr-monitor": { foto: "photo-1633311905139-7b6088a69e33", autor: "Jackson Sophat" },
+  // Fotos fijadas el 7-dic-2026.
+  "h-2026-12-gallup-agotamiento": { foto: "photo-1620809975674-10b8ff5f8e58", autor: "Elisa Ventur" },
+  "h-2026-12-bcg-consumo-valor": { foto: "photo-1670684684445-a4504dca0bbc", autor: "Jack Lee" },
 };
 
 // Grupos de fotos por industria y por tema (para hallazgos nuevos).
@@ -143,6 +146,11 @@ const IMAGENES_POR_CATEGORIA = {
     { foto: "photo-1758873269811-4e62e346b4b7", autor: "Vitaly Gariev" },
     { foto: "photo-1568992688065-536aad8a12f6", autor: "Redd Francisco" },
     { foto: "photo-1522071820081-009f0129c71c", autor: "Annie Spratt" },
+    // Sumadas el 7-dic-2026 (Unsplash, licencia gratuita).
+    { foto: "photo-1713947503867-3b27964f042b", autor: "Vitaly Gariev" },
+    { foto: "photo-1752650735615-9829d8008a01", autor: "Vitaly Gariev" },
+    { foto: "photo-1758598497429-6eb3895d5bfa", autor: "Vitaly Gariev" },
+    { foto: "photo-1758876022104-368b0f3fb6c9", autor: "Vitaly Gariev" },
   ],
   general: [
     { foto: "photo-1568992687947-868a62a9f521", autor: "Redd Francisco" },

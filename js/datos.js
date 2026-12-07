@@ -3133,6 +3133,163 @@ const HALLAZGOS = [
     lecturaEstado: "pendiente",
     estado: "PUBLICADO",
   },
+  {
+    id: "h-2026-12-gallup-agotamiento",
+    industria: null,
+    tema: "liderazgo_cultura",
+    subtema: "Liderazgo",
+    esEjemplo: false,
+    publicado: "2026-12-07",
+    fecha: "2026-11-30",
+    anio: "2026",
+    fuente: "Gallup",
+    estudio_es: "Más de 1 de cada 4 trabajadores en EE.UU. reporta agotamiento frecuente",
+    estudio_en: "More Than 1 in 4 U.S. Workers Report Frequent Burnout",
+    link: "https://www.gallup.com/workplace/716780/workers-report-frequent-burnout.aspx",
+    region_es: "Estados Unidos",
+    region_en: "United States",
+    hallazgo_es: "29% de los trabajadores en EE.UU. se siente agotado por su trabajo muy a menudo o siempre",
+    hallazgo_en: "29% of U.S. workers feel burned out at work very often or always",
+    dato_clave_es: "29% de los trabajadores en EE.UU. reporta agotamiento laboral frecuente (burnout), es decir, se siente agotado por su trabajo muy a menudo o siempre, y 72% lo experimenta al menos a veces. Para las organizaciones, el dato pesa porque el agotamiento se asocia con más intención de dejar la empresa y menos responsabilidad frente al cliente, y depende más de cómo se gestiona a las personas que de las horas trabajadas.",
+    dato_clave_en: "29% of U.S. workers report frequent burnout, meaning they feel burned out at work very often or always, and 72% experience it at least sometimes. For organizations, the figure matters because burnout is linked to a higher intention to leave and less responsibility toward customers, and it depends more on how people are managed than on hours worked.",
+    contexto_es: "Análisis de Gallup basado en su medición trimestral de la fuerza laboral de Estados Unidos, a cargo de Ryan Pendell. Encuesta web a 21,648 adultos que trabajan en organizaciones de Estados Unidos, del Gallup Panel, una muestra probabilística ponderada según la población nacional; margen de error de ±0.9 puntos. Trabajo de campo: del 5 al 19 de agosto de 2026 (algunas comparaciones usan datos del primer y segundo trimestre de 2026). Publicación: 30 de noviembre de 2026.",
+    contexto_en: "Gallup analysis based on its quarterly U.S. workforce measurement, by Ryan Pendell. Web survey of 21,648 adults working for U.S. organizations, drawn from the Gallup Panel, a probability-based sample weighted to the national population; margin of error of ±0.9 points. Fieldwork: August 5-19, 2026 (some comparisons use data from the first and second quarters of 2026). Published: November 30, 2026.",
+    puntos_es: [
+      "**El agotamiento frecuente alcanza a más de 1 de cada 4 trabajadores.** 29% se siente agotado por su trabajo muy a menudo o siempre, y 72% lo experimenta al menos a veces.",
+      "**Los mandos medios son el rol más expuesto.** 32% de quienes se identifican como jefes de equipo reporta agotamiento frecuente, frente a 29% de quienes lideran a otros jefes y 27% de los colaboradores sin personal a cargo.",
+      "**El agotamiento anticipa la rotación.** 74% de los empleados agotados busca activamente otro empleo o está atento a oportunidades, frente a 45% de quienes no reportan agotamiento frecuente.",
+      "**Se resiente el desempeño del equipo.** Solo 34% de los empleados agotados califica el desempeño de su equipo como excepcional o sobresaliente, frente a 53% del resto; además, son 25% menos propensos a sentir una gran responsabilidad por la calidad que recibe el cliente.",
+      "**El compromiso pesa más que las horas.** Según Gallup, el compromiso tiene una relación con el agotamiento 8.6 veces más fuerte que las horas trabajadas, y los empleados comprometidos son 67% menos propensos a reportarlo.",
+      "**La retroalimentación frecuente marca la diferencia.** 15% de quienes recibieron una retroalimentación significativa en la última semana reporta agotamiento frecuente, frente a 32% de quienes no la recibieron."
+    ],
+    puntos_en: [
+      "**Frequent burnout affects more than 1 in 4 workers.** 29% feel burned out at work very often or always, and 72% experience it at least sometimes.",
+      "**Managers are the most exposed role.** 32% of those who identify as managers report frequent burnout, compared with 29% of those who lead other managers and 27% of individual contributors.",
+      "**Burnout anticipates turnover.** 74% of burned-out employees are actively looking for another job or watching for opportunities, compared with 45% of those who do not report frequent burnout.",
+      "**Team performance suffers.** Only 34% of burned-out employees rate their team's performance as exceptional or outstanding, compared with 53% of other employees; they are also 25% less likely to feel great responsibility for the quality customers receive.",
+      "**Engagement matters more than hours.** According to Gallup, engagement has an 8.6 times stronger relationship to burnout than hours worked, and engaged employees are 67% less likely to report it.",
+      "**Frequent feedback makes a difference.** 15% of those who received meaningful feedback in the past week report frequent burnout, compared with 32% of those who did not."
+    ],
+    articulo_es: {
+      bajada: "El agotamiento laboral se mantiene alto y se concentra en los mandos medios, y su origen está más en la forma de gestionar a las personas que en la carga de horas.",
+      parrafos: [
+        "El agotamiento laboral es una experiencia extendida en Estados Unidos. Según el análisis de Gallup sobre su medición trimestral de la fuerza laboral, 29% de los trabajadores se siente agotado por su trabajo muy a menudo o siempre, y 72% lo experimenta al menos a veces. Gallup señala que la cifra se mantiene estable en los últimos años, mientras que el bienestar general de los empleados viene en descenso.",
+        "El dato no se reparte de forma pareja entre los roles. 32% de los jefes de equipo reporta agotamiento frecuente, frente a 29% de quienes lideran a otros jefes y 27% de los colaboradores sin personal a cargo. Si bien la diferencia es de pocos puntos, ubica a los mandos medios, quienes traducen las decisiones en tareas para sus equipos, como el rol más expuesto.",
+        "El agotamiento tiene un costo visible para el negocio. 74% de los empleados agotados busca otro empleo o está atento a oportunidades, frente a 45% del resto. Además, solo 34% de ellos califica el desempeño de su equipo como excepcional o sobresaliente, frente a 53% de los demás, y son 25% menos propensos a sentir una gran responsabilidad por la calidad que recibe el cliente.",
+        "El matiz más relevante está en las causas. El modelo de Gallup explica 28% de las diferencias en el agotamiento, y dentro de esa parte el compromiso es el factor de mayor peso. Su relación con el agotamiento es 8.6 veces más fuerte que la de las horas trabajadas. A esto se suma la retroalimentación: 15% de quienes la recibieron en la última semana reporta agotamiento frecuente, frente a 32% de quienes no la recibieron.",
+        "Para las organizaciones, el agotamiento deja de ser solo un tema de bienestar individual y pasa a ser un indicador de la calidad de la gestión. Gallup concluye que la forma en que se gestiona a las personas es un factor importante, y que mejorar las prácticas de los jefes es una de las vías más efectivas para reducirlo. Por ello, reducir la carga de horas no basta si no cambia la experiencia diaria del trabajo."
+      ]
+    },
+    articulo_en: {
+      bajada: "Burnout remains high and is concentrated among managers, and its origin lies more in how people are managed than in the number of hours worked.",
+      parrafos: [
+        "Burnout is a widespread experience in the United States. According to Gallup's analysis of its quarterly workforce measurement, 29% of workers feel burned out at work very often or always, and 72% experience it at least sometimes. Gallup notes that the figure has remained flat in recent years, while employees' overall wellbeing has been declining.",
+        "The figure is not evenly distributed across roles. 32% of managers report frequent burnout, compared with 29% of those who lead other managers and 27% of individual contributors. While the gap is only a few points, it places managers, who translate decisions into tasks for their teams, as the most exposed role.",
+        "Burnout has a visible business cost. 74% of burned-out employees are looking for another job or watching for opportunities, compared with 45% of other employees. In addition, only 34% of them rate their team's performance as exceptional or outstanding, compared with 53% of others, and they are 25% less likely to feel great responsibility for the quality customers receive.",
+        "The most relevant nuance lies in the causes. Gallup's model explains 28% of the variation in burnout, and within that share engagement is the most influential factor. Its relationship to burnout is 8.6 times stronger than that of hours worked. Feedback adds to this: 15% of those who received it in the past week report frequent burnout, compared with 32% of those who did not.",
+        "For organizations, burnout is no longer only an individual wellbeing issue; it becomes an indicator of management quality. Gallup concludes that how people are managed is an important factor, and that improving managers' practices is among the most effective ways to reduce it. For that reason, cutting hours is not enough if the day-to-day experience of work does not change."
+      ]
+    },
+    cita: {
+      original: "Workplace experiences are even more important to burnout than time spent working.",
+      traduccion_es: "Las experiencias en el trabajo pesan todavía más en el agotamiento que el tiempo que se dedica a trabajar.",
+      autor_es: "Ryan Pendell, Gallup (análisis sobre agotamiento laboral)",
+      autor_en: "Ryan Pendell, Gallup (burnout analysis)"
+    },
+    preguntas_es: [
+      "¿Qué carga de cambios y de decisiones recae hoy sobre los mandos medios, y qué apoyo reciben para sostenerla?",
+      "¿Con qué frecuencia reciben los equipos una retroalimentación significativa sobre su trabajo, y cómo se mide?",
+      "¿Qué indicadores permitirían detectar el agotamiento antes de que se traduzca en salidas o en una peor atención al cliente?"
+    ],
+    preguntas_en: [
+      "What load of changes and decisions falls on managers today, and what support do they receive to sustain it?",
+      "How often do teams receive meaningful feedback on their work, and how is it measured?",
+      "Which indicators would make it possible to detect burnout before it turns into departures or poorer customer service?"
+    ],
+    implicancia_es: null,
+    implicancia_en: null,
+    lecturaEstado: "pendiente",
+    estado: "PUBLICADO",
+  },
+  {
+    id: "h-2026-12-bcg-consumo-valor",
+    industria: "consumo_masivo",
+    tema: null,
+    subtema: null,
+    esEjemplo: false,
+    publicado: "2026-12-07",
+    archivo: true,
+    fecha: "2026-08-26",
+    anio: "2026",
+    fuente: "BCG",
+    estudio_es: "Cinco cambios en el comportamiento del consumidor que redefinen el crecimiento en 2026",
+    estudio_en: "Five Consumer Behavior Shifts Reshaping Growth in 2026",
+    link: "https://www.bcg.com/publications/2026/five-consumer-shifts-reshaping-growth",
+    region_es: "Global (12 mercados, incluidos EE.UU. y Brasil)",
+    region_en: "Global (12 markets, including the U.S. and Brazil)",
+    hallazgo_es: "67% de los consumidores de 12 mercados no compraría un producto que no ofrezca un valor sólido",
+    hallazgo_en: "67% of consumers in 12 markets would not buy a product that does not offer strong value",
+    dato_clave_es: "67% de los consumidores no compraría un producto, aunque pueda pagarlo, si no percibe en él un valor sólido; sin embargo, solo 14% de las más de 1,000 marcas analizadas por BCG gana de forma consistente en valor. Para las empresas de consumo masivo, significa que el precio abre la puerta a la consideración, pero la decisión de compra depende de lo que la marca demuestra.",
+    dato_clave_en: "67% of consumers would not buy a product, even if they could afford it, unless they see strong value in it; however, only 14% of the more than 1,000 brands BCG analyzed consistently win on value. For consumer goods companies, it means price opens the door to consideration, but the purchase decision depends on what the brand proves.",
+    contexto_es: "Estudio del Center for Customer Insight de BCG. Encuesta a más de 13,000 consumidores de 12 mercados (Alemania, Brasil, China, Corea del Sur, Estados Unidos, Francia, India, Italia, Japón, Reino Unido, Suecia y Turquía), con muestras balanceadas por edad, ingresos, género y región; se complementa con más de 100 entrevistas en profundidad y con el análisis de más de 1,000 marcas de 13 categorías. El informe no indica las fechas del trabajo de campo. Publicación: 26 de agosto de 2026.",
+    contexto_en: "Study by BCG's Center for Customer Insight. Survey of more than 13,000 consumers in 12 markets (Brazil, China, France, Germany, India, Italy, Japan, South Korea, Sweden, Turkey, the United Kingdom and the United States), with samples balanced by age, income, gender and region; complemented by more than 100 in-depth interviews and an analysis of more than 1,000 brands in 13 categories. The report does not state fieldwork dates. Published: August 26, 2026.",
+    puntos_es: [
+      "**El valor, no el precio, decide la compra.** 67% de los consumidores no compraría un producto, aunque pueda pagarlo, si no percibe en él un valor sólido.",
+      "**Pocas marcas cumplen esa expectativa.** Solo 14% de las más de 1,000 marcas analizadas por BCG gana de forma consistente en valor.",
+      "**La sobrecarga de información debilita la confianza.** 43% de los consumidores se siente mentalmente abrumado por la cantidad de información que recibe, y más de la mitad no confía plenamente en ninguna fuente de información.",
+      "**La confianza en la IA avanza, pero con reservas.** 20% de los consumidores confía plenamente hoy en las herramientas de IA y otro 15% espera hacerlo hacia 2030; sin embargo, 60% limita la información personal o sensible que comparte con ellas.",
+      "**La IA ya interviene más en la compra en los mercados en desarrollo.** 50% de los consumidores de esos mercados usa la IA en su proceso de compra, frente a 26% en los mercados desarrollados.",
+      "**Se valora lo que simplifica el día a día.** 77% de los consumidores valora los productos y servicios que reducen las complicaciones de su vida diaria."
+    ],
+    puntos_en: [
+      "**Value, not price, decides the purchase.** 67% of consumers would not buy a product, even if they could afford it, unless they see strong value in it.",
+      "**Few brands meet that expectation.** Only 14% of the more than 1,000 brands BCG analyzed consistently win on value.",
+      "**Information overload weakens trust.** 43% of consumers feel mentally overwhelmed by the volume of information they encounter, and more than half do not fully trust any source of information.",
+      "**Trust in AI is growing, but with reservations.** 20% of consumers fully trust AI tools today and another 15% expect to do so by 2030; however, 60% limit the personal or sensitive information they share with them.",
+      "**AI already plays a larger role in purchases in developing markets.** 50% of consumers in those markets use AI in their purchase journeys, compared with 26% in developed markets.",
+      "**What simplifies daily life is valued.** 77% of consumers value products and services that reduce friction in their daily lives."
+    ],
+    articulo_es: {
+      bajada: "El consumidor exige pruebas concretas de valor antes de comprar, mientras que pocas marcas logran demostrarlo de manera consistente.",
+      parrafos: [
+        "El estudio de BCG sobre cinco cambios en el comportamiento del consumidor identifica un criterio de compra más exigente. 67% de los consumidores de 12 mercados no compraría un producto, aunque pueda pagarlo, si no percibe en él un valor sólido. Según BCG, el precio determina si un producto entra en la consideración, pero el valor determina si finalmente se compra.",
+        "La evidencia muestra una brecha entre esa exigencia y la oferta. Solo 14% de las más de 1,000 marcas analizadas gana de forma consistente en valor. A esto se suma que 77% de los consumidores valora los productos y servicios que reducen las complicaciones de su vida diaria, lo que amplía la definición de valor más allá del producto.",
+        "El matiz está en la confianza. 43% de los consumidores se siente mentalmente abrumado por la cantidad de información que recibe, y más de la mitad no confía plenamente en ninguna fuente. En ese contexto, la IA gana terreno como fuente de recomendación: 20% de los consumidores confía plenamente hoy en estas herramientas y otro 15% espera hacerlo hacia 2030, si bien 60% limita la información personal que comparte con ellas.",
+        "Para las empresas de consumo masivo, lo que está en juego es la credibilidad de la marca en un recorrido de compra que ya no controlan del todo. En los mercados en desarrollo, 50% de los consumidores usa la IA en su proceso de compra, frente a 26% en los desarrollados. Según BCG, las marcas que no revisan cómo las presentan estas herramientas pueden quedar fuera de la consideración antes de que el recorrido empiece.",
+        "Leído en conjunto, el estudio describe a un consumidor que compra con más criterio y confía con más reservas. Para las marcas, la consecuencia es concreta: el valor ya no se comunica con el precio, sino que se demuestra con calidad, transparencia y una experiencia más simple."
+      ]
+    },
+    articulo_en: {
+      bajada: "Consumers demand concrete proof of value before buying, while few brands manage to demonstrate it consistently.",
+      parrafos: [
+        "BCG's study of five consumer behavior shifts identifies a more demanding purchase criterion. 67% of consumers in 12 markets would not buy a product, even if they could afford it, unless they see strong value in it. According to BCG, price determines whether a product enters consideration, but value determines whether it is ultimately bought.",
+        "The evidence shows a gap between that expectation and what is on offer. Only 14% of the more than 1,000 brands analyzed consistently win on value. In addition, 77% of consumers value products and services that reduce friction in their daily lives, which broadens the definition of value beyond the product itself.",
+        "The nuance lies in trust. 43% of consumers feel mentally overwhelmed by the volume of information they encounter, and more than half do not fully trust any source. In that context, AI is gaining ground as a source of recommendations: 20% of consumers fully trust these tools today and another 15% expect to do so by 2030, while 60% limit the personal information they share with them.",
+        "For consumer goods companies, what is at stake is brand credibility in a purchase journey they no longer fully control. In developing markets, 50% of consumers use AI in their purchase journeys, compared with 26% in developed markets. According to BCG, brands that have not reviewed how these tools present them may be excluded from consideration before the journey even begins.",
+        "Read as a whole, the study describes consumers who buy with more discernment and trust with more reservations. For brands, the consequence is concrete: value is no longer communicated through price but demonstrated through quality, transparency and a simpler experience."
+      ]
+    },
+    cita: {
+      original: "Price determines whether a product enters consumers’ consideration, but value determines whether consumers buy.",
+      traduccion_es: "El precio determina si un producto entra en la consideración de los consumidores, pero el valor determina si lo compran.",
+      autor_es: "Informe Five Consumer Behavior Shifts Reshaping Growth in 2026 (BCG)",
+      autor_en: "Five Consumer Behavior Shifts Reshaping Growth in 2026 report (BCG)"
+    },
+    preguntas_es: [
+      "¿Qué pruebas concretas de valor ofrece hoy cada marca del portafolio, más allá del precio?",
+      "¿Cómo presentan las herramientas de IA a las marcas de la compañía, y quién es responsable de revisarlo?",
+      "¿Qué parte de la experiencia de compra genera complicaciones que el consumidor ya no está dispuesto a aceptar?"
+    ],
+    preguntas_en: [
+      "What concrete proof of value does each brand in the portfolio offer today, beyond price?",
+      "How do AI tools present the company's brands, and who is responsible for reviewing it?",
+      "Which parts of the purchase experience create friction that consumers are no longer willing to accept?"
+    ],
+    implicancia_es: null,
+    implicancia_en: null,
+    lecturaEstado: "pendiente",
+    estado: "PUBLICADO",
+  },
 ];
 
 
