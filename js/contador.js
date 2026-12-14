@@ -8,15 +8,15 @@
 // - publicados: estudios publicados como hallazgo en la web.
 
 const CONTADOR = {
-  actualizado: "2026-12-07",
+  actualizado: "2026-12-14",
   semana: {
-    revisados: 9,
-    seleccionados: 2,
-    publicados: 2,
+    revisados: 11,
+    seleccionados: 3,
+    publicados: 3,
   },
   desdeInicio: {
-    revisados: 135,
-    seleccionados: 43,
-    publicados: 40,
+    revisados: 146,
+    seleccionados: 46,
+    publicados: 43,
   },
 };

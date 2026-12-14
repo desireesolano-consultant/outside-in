@@ -57,6 +57,10 @@ const IMAGENES_POR_HALLAZGO = {
   // Fotos fijadas el 7-dic-2026.
   "h-2026-12-gallup-agotamiento": { foto: "photo-1620809975674-10b8ff5f8e58", autor: "Elisa Ventur" },
   "h-2026-12-bcg-consumo-valor": { foto: "photo-1670684684445-a4504dca0bbc", autor: "Jack Lee" },
+  // Fotos fijadas el 14-dic-2026.
+  "h-2026-12-kpmg-trabajadores-ia": { foto: "photo-1706466614149-5e04fd018a49", autor: "Neeqolah Creative Works" },
+  "h-2026-12-bcg-banca-clientes-ia": { foto: "photo-1565347878134-064b9185ced8", autor: "Christian Wiediger" },
+  "h-2026-12-ey-trabajo-ia": { foto: "photo-1738003667850-a2fb736e31b3", autor: "Shubham Dhage" },
 };
 
 // Grupos de fotos por industria y por tema (para hallazgos nuevos).

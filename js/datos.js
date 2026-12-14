@@ -253,83 +253,6 @@ const HALLAZGOS = [
     estado: "PUBLICADO",
   },
   {
-    id: "h-2026-10-deloitte-agentic",
-    industria: null,
-    tema: "ia_personas",
-    subtema: "IA y trabajo",
-    esEjemplo: false,
-    publicado: "2026-10-21",
-    archivo: true, // estudio de archivo: no lleva "Nuevo" ni encabeza la portada
-    fecha: "2025-12-10",
-    anio: "2025",
-    fuente: "Deloitte",
-    estudio_es: "Tech Trends 2026: The agentic reality check",
-    estudio_en: "Tech Trends 2026: The agentic reality check",
-    link: "https://www.deloitte.com/us/en/insights/topics/technology-management/tech-trends/2026/agentic-ai-strategy.html",
-    region_es: "Global",
-    region_en: "Global",
-    hallazgo_es: "Solo 11% de las organizaciones ya usa agentes de IA en su operación diaria",
-    hallazgo_en: "Only 11% of organizations already use AI agents in their daily operations",
-    dato_clave_es: "Solo 11% de las organizaciones opera agentes de IA, es decir, sistemas que ejecutan tareas por su cuenta, en producción, mientras 38% sigue en pilotos y 42% todavía elabora su hoja de ruta. Para las organizaciones, significa que el valor de esta tecnología depende menos de probarla y más de rediseñar los procesos donde va a operar.",
-    dato_clave_en: "Only 11% of organizations run AI agents, meaning systems that carry out tasks on their own, in production, while 38% are still piloting and 42% are still building their roadmap. For organizations, it means that the value of this technology depends less on testing it and more on redesigning the processes in which it will operate.",
-    contexto_es: "Capítulo del informe Tech Trends 2026 de Deloitte dedicado a la IA agéntica. Combina datos de la encuesta Emerging Technology Trends 2025 de la firma con entrevistas a ejecutivos de empresas como HPE, Dell, Toyota, Mapfre y Moderna. Publicación: diciembre de 2025.",
-    contexto_en: "Chapter of Deloitte's Tech Trends 2026 report on agentic AI. It combines data from the firm's 2025 Emerging Technology Trends survey with interviews with executives at companies such as HPE, Dell, Toyota, Mapfre and Moderna. Published: December 2025.",
-    puntos_es: [
-      "**La experimentación supera con amplitud a la operación real.** 38% de las organizaciones prueba agentes de IA en pilotos y 30% los explora, mientras que solo 11% los opera en producción.",
-      "**Apenas 1 de cada 4 está cerca de capturar valor.** 14% tiene soluciones listas para desplegar y 11% ya las opera: en conjunto, 25% de las organizaciones.",
-      "**Una parte relevante avanza sin rumbo definido.** 42% aún desarrolla su hoja de ruta para agentes y 35% no cuenta con una estrategia formal.",
-      "**Los datos son el primer cuello de botella.** Casi la mitad identifica la búsqueda (48%) y la reutilización (47%) de datos como obstáculos para automatizar con IA.",
-      "**El valor exige rediseñar procesos, no solo automatizarlos.** Según Deloitte, el principal error es automatizar procesos pensados para personas en lugar de rediseñar el trabajo de principio a fin; Moderna, por ejemplo, unió Recursos Humanos y Tecnología bajo un mismo liderazgo para planificarlo."
-    ],
-    puntos_en: [
-      "**Experimentation far outpaces real operation.** 38% of organizations are piloting AI agents and 30% are exploring them, while only 11% run them in production.",
-      "**Barely 1 in 4 is close to capturing value.** 14% have solutions ready to deploy and 11% already run them: 25% of organizations combined.",
-      "**A significant share is moving without a defined direction.** 42% are still developing their agent roadmap, and 35% have no formal strategy.",
-      "**Data is the first bottleneck.** Nearly half cite data searchability (48%) and reusability (47%) as obstacles to automating with AI.",
-      "**Value requires redesigning processes, not just automating them.** According to Deloitte, the main mistake is automating processes designed for people instead of redesigning work end to end; Moderna, for example, brought HR and Technology under one leader to plan it."
-    ],
-    articulo_es: {
-      "bajada": "Las organizaciones experimentan con agentes de IA mucho más de lo que los ponen a operar, y Deloitte atribuye esa distancia al diseño del trabajo antes que a la tecnología.",
-      "parrafos": [
-        "La IA agéntica avanza mucho más lento de lo que sugiere el entusiasmo del mercado. El informe Tech Trends 2026 de Deloitte muestra que 38% de las organizaciones prueba agentes de IA, sistemas que ejecutan tareas por su cuenta, en fase piloto, mientras que apenas 11% los opera en producción. Además, 35% no tiene una estrategia formal. La distancia entre experimentar y operar es la principal señal del informe.",
-        "El obstáculo rara vez es la tecnología. Las empresas intentan automatizar procesos diseñados por y para personas, en lugar de replantear cómo debería hacerse el trabajo. A ello se suman sistemas heredados que no fueron concebidos para agentes y datos difíciles de encontrar (48%) y de reutilizar (47%). En conjunto, estas cifras ubican el cuello de botella en los procesos y los datos, no en los agentes.",
-        "Las organizaciones que avanzan no retiran a las personas del proceso, sino que definen con precisión dónde intervienen. Toyota utiliza un agente para seguir la llegada de vehículos a los concesionarios, una tarea que antes exigía consultar entre 50 y 100 pantallas de sus sistemas centrales. En la aseguradora Mapfre, los agentes resuelven tareas administrativas de siniestros, mientras que toda comunicación sensible con un cliente pasa por una persona. El diseño híbrido, y no la automatización total, es lo que permite escalar.",
-        "Para el negocio, el cambio alcanza la forma misma de organizar el trabajo. Gartner, citado en el informe, proyecta que en 2028 el 15% de las decisiones operativas del día a día se tomará de forma autónoma, frente a ninguna en 2024. Deloitte describe una fuerza laboral \"de silicio\" que requerirá prácticas similares a la gestión de personas, desde la incorporación hasta la evaluación de desempeño. Por ello, Moderna integró Recursos Humanos y Tecnología bajo un mismo liderazgo para planificar el trabajo de personas y agentes.",
-        "La ventaja competitiva no dependerá de cuántos agentes despliegue una empresa, sino de la calidad con que diseñe su colaboración con las personas. La tecnología ya está disponible; el rediseño del trabajo es la tarea pendiente."
-      ]
-    },
-    articulo_en: {
-      "bajada": "Organizations are experimenting with AI agents far more than they are putting them to work, and Deloitte attributes that gap to work design rather than to the technology.",
-      "parrafos": [
-        "Agentic AI is advancing far more slowly than market enthusiasm suggests. Deloitte's Tech Trends 2026 report shows that 38% of organizations are piloting AI agents, systems that carry out tasks on their own, while only 11% run them in production. In addition, 35% have no formal strategy. The distance between experimenting and operating is the report's central signal.",
-        "The obstacle is rarely the technology. Companies try to automate processes designed by and for people instead of rethinking how the work should be done. Added to this are legacy systems not built for agents and data that is hard to find (48%) and to reuse (47%). Together, these figures place the bottleneck in processes and data, not in the agents.",
-        "The organizations that are making progress do not remove people from the process; they define precisely where people step in. Toyota uses an agent to track vehicle arrivals at dealerships, a task that previously required checking 50 to 100 mainframe screens. At insurer Mapfre, agents handle administrative claims tasks, while every sensitive customer communication goes through a person. Hybrid design, not full automation, is what makes scaling possible.",
-        "For the business, the shift reaches the very way work is organized. Gartner, cited in the report, projects that by 2028, 15% of day-to-day operational decisions will be made autonomously, compared with none in 2024. Deloitte describes a \"silicon-based\" workforce that will require practices similar to people management, from onboarding to performance management. Moderna therefore brought Human Resources and Technology under a single leader to plan the work of people and agents.",
-        "Competitive advantage will not depend on how many agents a company deploys but on how well it designs their collaboration with people. The technology is already available; the redesign of work is the task still pending."
-      ]
-    },
-    cita: {
-      "original": "It's hybrid by design",
-      "traduccion_es": "Es híbrido por diseño",
-      "autor_es": "Maribel Solanas Gonzalez, directora global de datos de Mapfre, en el informe de Deloitte",
-      "autor_en": "Maribel Solanas Gonzalez, group chief data officer at Mapfre, in Deloitte's report"
-    },
-    preguntas_es: [
-      "¿Qué procesos de la organización podrían rediseñarse de principio a fin antes de incorporar agentes de IA?",
-      "¿Qué decisiones deben seguir en manos de personas y cómo se comunica ese criterio a los equipos?",
-      "¿Qué área asume la planificación del trabajo cuando una parte la realizan personas y otra, agentes?"
-    ],
-    preguntas_en: [
-      "Which processes in the organization could be redesigned end to end before AI agents are introduced?",
-      "Which decisions should remain in people's hands, and how is that criterion communicated to teams?",
-      "Which function takes ownership of workforce planning when part of the work is done by people and part by agents?"
-    ],
-    implicancia_es: null,
-    implicancia_en: null,
-    lecturaEstado: "pendiente",
-    estado: "PUBLICADO",
-  },
-  {
     id: "h-2026-10-mckinsey-inversionistas",
     industria: null,
     tema: "liderazgo_cultura",
@@ -3284,6 +3207,240 @@ const HALLAZGOS = [
       "What concrete proof of value does each brand in the portfolio offer today, beyond price?",
       "How do AI tools present the company's brands, and who is responsible for reviewing it?",
       "Which parts of the purchase experience create friction that consumers are no longer willing to accept?"
+    ],
+    implicancia_es: null,
+    implicancia_en: null,
+    lecturaEstado: "pendiente",
+    estado: "PUBLICADO",
+  },
+  {
+    id: "h-2026-12-kpmg-trabajadores-ia",
+    industria: null,
+    tema: "ia_personas",
+    subtema: "IA y trabajo",
+    esEjemplo: false,
+    publicado: "2026-12-14",
+    fecha: "2026-12-01",
+    anio: "2026",
+    fuente: "KPMG",
+    estudio_es: "Encuesta al trabajador estadounidense 2026",
+    estudio_en: "2026 American Worker Survey",
+    link: "https://kpmg.com/kpmg-us/content/dam/kpmg/corporate-communications/pdf/2026/AmericanWorkerSurvey.pdf",
+    region_es: "Estados Unidos",
+    region_en: "United States",
+    hallazgo_es: "72% de los empleados de grandes empresas de EE.UU. quiere más formación en IA en los próximos dos años",
+    hallazgo_en: "72% of employees at large U.S. companies want more AI training within the next two years",
+    dato_clave_es: "72% de los más de 2,100 empleados de grandes empresas de EE.UU. encuestados por KPMG quiere formación adicional en IA en los próximos dos años. Sin embargo, la proporción que dice que su jefe le comunica cómo usar la IA cayó 13.3 puntos frente a 2025. Para las organizaciones, el dato muestra que la demanda de aprendizaje de los trabajadores avanza más rápido que el acompañamiento de los mandos medios.",
+    dato_clave_en: "72% of the more than 2,100 employees of large U.S. companies surveyed by KPMG want additional AI training within the next two years. However, the share who say their manager communicates how to use AI fell 13.3 points from 2025. For organizations, the figure shows that workers' demand for learning is moving faster than the support they receive from managers.",
+    contexto_es: "Encuesta de KPMG en Estados Unidos a más de 2,100 empleados de empresas de 5,000 empleados o más (47% trabaja en organizaciones de más de 100,000 empleados), de sectores como tecnología, medios y telecomunicaciones (24%), consumo masivo y retail (19%), manufactura industrial (14%), servicios financieros (11%) y salud (10%); 95% trabaja a tiempo completo. Los resultados se comparan con la edición de 2025. El informe no indica las fechas del trabajo de campo ni el día de publicación: la fecha corresponde al anuncio de KPMG del 1 de diciembre de 2026.",
+    contexto_en: "KPMG survey in the United States of more than 2,100 employees of companies with 5,000 or more employees (47% work at organizations with more than 100,000 employees), in sectors such as technology, media and telecom (24%), consumer and retail (19%), industrial manufacturing (14%), financial services (11%) and health care (10%); 95% work full time. Results are compared with the 2025 edition. The report does not state the fieldwork dates or the publication day: the date is that of KPMG's announcement on December 1, 2026.",
+    puntos_es: [
+      "**Los trabajadores piden más formación.** 72% quiere formación adicional en IA en los próximos dos años, y 68% se siente preparado para adaptarse a esta tecnología.",
+      "**El acompañamiento de los jefes retrocede.** La proporción de trabajadores que dice que su jefe le comunica cómo usar la IA cayó 13.3 puntos frente a 2025, y la que dice que su jefe lo ayuda a adaptarse a la IA cayó en la misma medida.",
+      "**La IA se asocia menos con nuevas oportunidades.** La proporción de trabajadores que cree que la automatización crea nuevas oportunidades de carrera cayó 15.1 puntos frente a 2025.",
+      "**La retención queda expuesta.** 42% de los trabajadores consideró dejar su puesto este año y, de ellos, 62.3% busca empleo activamente.",
+      "**Los mandos medios se sienten responsables de su equipo.** 79.9% de los encuestados con personal a cargo se siente responsable del bienestar de su equipo.",
+      "**En servicios financieros cae la confianza en la IA.** 64% de los trabajadores del sector dice que la IA mejora su eficiencia, frente a 80.9% en 2025, y 61% cree que abrirá nuevas oportunidades de carrera, frente a 75.2%."
+    ],
+    puntos_en: [
+      "**Workers are asking for more training.** 72% want additional AI training within the next two years, and 68% feel prepared to adapt to the technology.",
+      "**Managers' support is declining.** The share of workers who say their manager communicates how to use AI fell 13.3 points from 2025, and the share who say their manager helps them adapt to AI fell by the same amount.",
+      "**AI is less associated with new opportunities.** The share of workers who believe automation creates new career opportunities fell 15.1 points from 2025.",
+      "**Retention is exposed.** 42% of workers considered leaving their role this year and, of those, 62.3% are actively looking for a job.",
+      "**Managers feel responsible for their teams.** 79.9% of respondents who manage people feel responsible for their team's wellbeing.",
+      "**Confidence in AI is falling in financial services.** 64% of the sector's workers say AI improves their efficiency, compared with 80.9% in 2025, and 61% believe it will create new career opportunities, compared with 75.2%."
+    ],
+    articulo_es: {
+      bajada: "Los trabajadores piden más formación en IA, mientras que el acompañamiento de sus jefes y la confianza en las oportunidades de carrera retroceden.",
+      parrafos: [
+        "La Encuesta al trabajador estadounidense 2026 de KPMG, realizada a más de 2,100 empleados de grandes empresas de Estados Unidos, muestra una fuerza laboral dispuesta a trabajar con IA. 68% se siente preparado para adaptarse a esta tecnología y 72% quiere formación adicional en los próximos dos años. Es decir, la demanda de aprendizaje parte de los propios trabajadores.",
+        "Sin embargo, el apoyo para convertir esa disposición en un uso efectivo se debilitó. La proporción de trabajadores que dice que su jefe le comunica cómo usar la IA cayó 13.3 puntos frente a 2025, y la que dice que su jefe lo ayuda a adaptarse cayó en la misma medida. KPMG lo resume en uno de sus hallazgos: entregar herramientas de IA no basta para cambiar la forma de trabajar.",
+        "El matiz está en las expectativas de carrera. La proporción de trabajadores que cree que la automatización crea nuevas oportunidades de carrera cayó 15.1 puntos en un año. En servicios financieros el retroceso es más visible: 64% de los trabajadores del sector dice que la IA mejora su eficiencia, frente a 80.9% en 2025, y 61% cree que abrirá nuevas oportunidades, frente a 75.2%.",
+        "Para el negocio, lo que está en juego es la retención y la capacidad de los mandos medios. 42% de los trabajadores consideró dejar su puesto este año y, de ellos, 62.3% busca empleo activamente. A su vez, 79.9% de los encuestados con personal a cargo se siente responsable del bienestar de su equipo, una exigencia que se suma a la de guiar la adopción de la IA.",
+        "En conjunto, el estudio indica que la adopción de la IA ya no depende solo del acceso a la tecnología, sino del acompañamiento que reciben las personas. Por ello, el desafío para las organizaciones es que los jefes cuenten con el tiempo, la información y el respaldo necesarios para explicar a sus equipos cómo cambia su trabajo."
+      ]
+    },
+    articulo_en: {
+      bajada: "Workers are asking for more AI training, while their managers' support and their confidence in career opportunities are declining.",
+      parrafos: [
+        "KPMG's 2026 American Worker Survey, conducted among more than 2,100 employees of large U.S. companies, shows a workforce willing to work with AI. 68% feel prepared to adapt to the technology and 72% want additional training within the next two years. In other words, the demand for learning comes from workers themselves.",
+        "However, the support needed to turn that willingness into effective use has weakened. The share of workers who say their manager communicates how to use AI fell 13.3 points from 2025, and the share who say their manager helps them adapt fell by the same amount. KPMG sums it up in one of its findings: providing AI tools is not enough to change how people work.",
+        "The nuance lies in career expectations. The share of workers who believe automation creates new career opportunities fell 15.1 points in one year. The decline is more visible in financial services: 64% of the sector's workers say AI improves their efficiency, compared with 80.9% in 2025, and 61% believe it will create new opportunities, compared with 75.2%.",
+        "For the business, what is at stake is retention and managers' capacity. 42% of workers considered leaving their role this year and, of those, 62.3% are actively looking for a job. At the same time, 79.9% of respondents who manage people feel responsible for their team's wellbeing, a demand that adds to the task of guiding AI adoption.",
+        "Taken together, the study indicates that AI adoption no longer depends only on access to the technology, but on the support people receive. The challenge for organizations is therefore to give managers the time, information and backing they need to explain to their teams how their work is changing."
+      ]
+    },
+    cita: {
+      original: "Providing AI tools alone is not driving behavioral change",
+      traduccion_es: "Entregar herramientas de IA, por sí solo, no está generando un cambio en la forma de trabajar.",
+      autor_es: "Informe 2026 American Worker Survey (KPMG)",
+      autor_en: "2026 American Worker Survey report (KPMG)"
+    },
+    preguntas_es: [
+      "¿Qué información y qué apoyo reciben los mandos medios para explicar a sus equipos cómo usar la IA en su trabajo?",
+      "¿Cómo responde la organización a la demanda de formación en IA que plantean los trabajadores para los próximos dos años?",
+      "¿Qué caminos de carrera se pueden mostrar a los equipos cuyo trabajo cambia con la IA?"
+    ],
+    preguntas_en: [
+      "What information and support do managers receive to explain to their teams how to use AI in their work?",
+      "How is the organization responding to workers' demand for AI training over the next two years?",
+      "What career paths can be shown to teams whose work is changing with AI?"
+    ],
+    implicancia_es: null,
+    implicancia_en: null,
+    lecturaEstado: "pendiente",
+    estado: "PUBLICADO",
+  },
+  {
+    id: "h-2026-12-bcg-banca-clientes-ia",
+    industria: "servicios_financieros",
+    tema: null,
+    subtema: null,
+    esEjemplo: false,
+    publicado: "2026-12-14",
+    fecha: "2026-12-03",
+    anio: "2026",
+    fuente: "BCG",
+    estudio_es: "Cómo ganar al cliente bancario que decide con IA (Informe de banca minorista 2026)",
+    estudio_en: "Winning the AI-First Banking Customer (Retail Banking Report 2026)",
+    link: "https://web-assets.bcg.com/83/2b/840191e44841b326208e4b1b8391/2026-retail-banking-report-nov-2026-web.pdf",
+    region_es: "Global (9 mercados, incluidos EE.UU., Canadá y Brasil)",
+    region_en: "Global (9 markets, including the U.S., Canada and Brazil)",
+    hallazgo_es: "24% de los clientes de EE.UU. que usó IA para decidir sobre sus finanzas cambió de banco principal",
+    hallazgo_en: "24% of U.S. customers who used AI for a financial decision switched their primary bank",
+    dato_clave_es: "En EE.UU., 24% de los clientes que usó IA generativa para tomar una decisión financiera cambió de banco principal en el último año, frente a 6% del resto de los clientes. Para las entidades de servicios financieros, el dato indica que los clientes que deciden con IA, a los que BCG ubica entre los más valiosos, son también de los más dispuestos a cambiar de entidad.",
+    dato_clave_en: "In the U.S., 24% of customers who used generative AI to make a financial decision switched their primary bank in the past year, compared with 6% of other customers. For financial services firms, the figure indicates that customers who decide with AI, whom BCG places among the most valuable, are also among the most willing to switch providers.",
+    contexto_es: "Informe global de banca minorista 2026 de BCG. Se basa en la encuesta BCG REBEX a consumidores, con muestras representativas a nivel nacional en nueve mercados: Estados Unidos (2,424 personas), Francia (1,723), Brasil (1,565), Reino Unido (1,532), Singapur (1,230), Portugal (1,029), Canadá (774), Tailandia (482) y Bélgica (460). El informe suma otras encuestas de BCG a consumidores y a entidades financieras. Trabajo de campo: agosto a noviembre de 2026. Publicación: 3 de diciembre de 2026.",
+    contexto_en: "BCG's Global Retail Banking Report 2026. It is based on the BCG REBEX consumer survey, with nationally representative samples in nine markets: the United States (2,424 people), France (1,723), Brazil (1,565), the United Kingdom (1,532), Singapore (1,230), Portugal (1,029), Canada (774), Thailand (482) and Belgium (460). The report adds other BCG surveys of consumers and financial institutions. Fieldwork: August to November 2026. Published: December 3, 2026.",
+    puntos_es: [
+      "**La IA ya interviene en las decisiones financieras.** 30% de los clientes bancarios de EE.UU. usó IA generativa para tomar una decisión financiera; en los nueve mercados la proporción va de 19% en Bélgica a 59% en Brasil.",
+      "**Quienes deciden con IA cambian más de banco.** En EE.UU., 24% de los clientes que usó IA para una decisión financiera cambió de banco principal en el último año, frente a 6% del resto de los clientes.",
+      "**La IA pesa en la elección final.** En otra encuesta de BCG en seis países europeos, 23% de los usuarios de IA dice que la IA cambió su elección final de banco o aseguradora.",
+      "**El propio banco conserva una ventaja de confianza.** En EE.UU., 63% de los clientes se siente cómodo con que su banco le recomiende productos de forma proactiva, frente a 41% que consideraría un producto recomendado por una herramienta de IA de uso general.",
+      "**Una parte de los clientes pone límites.** Entre 38% y 48% de los clientes de Bélgica, Canadá, Francia, Portugal, Reino Unido y EE.UU. no quiere ninguna intervención de la IA en su dinero, frente a entre 16% y 17% en Brasil, Singapur y Tailandia.",
+      "**Otra parte está abierta a probar.** Además de quienes ya la usan, entre 22% y 31% de los encuestados de cada mercado dice estar dispuesto a probar la IA como apoyo para manejar su dinero."
+    ],
+    puntos_en: [
+      "**AI is already part of financial decisions.** 30% of U.S. banking customers have used generative AI to make a financial decision; across the nine markets the share ranges from 19% in Belgium to 59% in Brazil.",
+      "**Those who decide with AI switch banks more often.** In the U.S., 24% of customers who used AI for a financial decision switched their primary bank in the past year, compared with 6% of other customers.",
+      "**AI influences the final choice.** In another BCG survey in six European countries, 23% of AI users say AI changed their final choice of bank or insurer.",
+      "**Customers' own bank keeps a trust advantage.** In the U.S., 63% of customers are comfortable with their bank proactively recommending products, compared with 41% who would consider a product recommended by a general-purpose AI tool.",
+      "**Some customers set limits.** Between 38% and 48% of customers in Belgium, Canada, France, Portugal, the UK and the U.S. want no AI involvement at all with their money, compared with 16% to 17% in Brazil, Singapore and Thailand.",
+      "**Others are open to trying it.** Beyond current users, between 22% and 31% of respondents in each market say they are open to trying AI as a partner for managing their money."
+    ],
+    articulo_es: {
+      bajada: "Los clientes que usan IA para decidir sobre sus finanzas están entre los más valiosos y los más dispuestos a cambiar de entidad, lo que obliga a revisar cómo se construye la relación con ellos.",
+      parrafos: [
+        "El Informe de banca minorista 2026 de BCG muestra que la IA generativa ya forma parte de las decisiones financieras de los consumidores. En Estados Unidos, 30% de los clientes bancarios la usó para tomar una decisión financiera, y en los nueve mercados de la encuesta la proporción va de 19% en Bélgica a 59% en Brasil. A esto se suma que entre 22% y 31% de los encuestados de cada mercado está dispuesto a probarla.",
+        "Este uso se asocia con una menor permanencia de los clientes. En Estados Unidos, 24% de quienes usaron IA para una decisión financiera cambió de banco principal en el último año, frente a 6% del resto. En otra encuesta de BCG en seis países europeos, 23% de los usuarios de IA dice que la IA cambió su elección final de banco o aseguradora. BCG describe a estos clientes como de los más valiosos y, a la vez, de los más dispuestos a irse.",
+        "El matiz está en la confianza. En Estados Unidos, 63% de los clientes se siente cómodo con que su propio banco le recomiende productos, frente a 41% que consideraría un producto sugerido por una herramienta de IA de uso general. Al mismo tiempo, entre 38% y 48% de los clientes de seis mercados, incluidos Estados Unidos y Canadá, no quiere ninguna intervención de la IA en su dinero, mientras que en Brasil, Singapur y Tailandia esa proporción baja a entre 16% y 17%.",
+        "Para las entidades de servicios financieros, lo que está en juego es la relación con sus clientes más rentables. Según el informe, la ventaja del banco está en la relación y en el conocimiento que ya tiene de cada cliente. Sin embargo, BCG advierte que una herramienta nueva no basta: los asesores y el personal de operaciones necesitan tiempo, formación y autoridad para trabajar de otra manera.",
+        "En conjunto, el estudio indica que la IA cambia la forma en que los clientes eligen a su entidad y eleva la exigencia sobre quienes los atienden. El desafío para las organizaciones es preparar a sus equipos para acompañar a clientes que llegan informados por la IA, sin perder la confianza que hoy los distingue."
+      ]
+    },
+    articulo_en: {
+      bajada: "Customers who use AI to make financial decisions are among the most valuable and the most willing to switch providers, which calls for rethinking how the relationship with them is built.",
+      parrafos: [
+        "BCG's Retail Banking Report 2026 shows that generative AI is already part of consumers' financial decisions. In the United States, 30% of banking customers have used it to make a financial decision, and across the nine markets in the survey the share ranges from 19% in Belgium to 59% in Brazil. In addition, between 22% and 31% of respondents in each market are open to trying it.",
+        "This use is linked to lower customer retention. In the United States, 24% of those who used AI for a financial decision switched their primary bank in the past year, compared with 6% of other customers. In another BCG survey in six European countries, 23% of AI users say AI changed their final choice of bank or insurer. BCG describes these customers as among the most valuable and, at the same time, the most willing to leave.",
+        "The nuance lies in trust. In the United States, 63% of customers are comfortable with their own bank recommending products, compared with 41% who would consider a product suggested by a general-purpose AI tool. At the same time, between 38% and 48% of customers in six markets, including the U.S. and Canada, want no AI involvement at all with their money, while in Brazil, Singapore and Thailand that share falls to between 16% and 17%.",
+        "For financial services firms, what is at stake is the relationship with their most profitable customers. According to the report, the bank's advantage lies in the relationship and in what it already knows about each customer. However, BCG notes that a new tool is not enough: advisors and operations staff need time, training and authority to work differently.",
+        "Taken together, the study indicates that AI is changing how customers choose their provider and raising the bar for the people who serve them. The challenge for organizations is to prepare their teams to support customers who arrive informed by AI, without losing the trust that sets them apart today."
+      ]
+    },
+    cita: {
+      original: "Customers who use AI for money matters are among a bank's most valuable and most mobile customers.",
+      traduccion_es: "Los clientes que usan IA para sus asuntos de dinero están entre los más valiosos de un banco y entre los más dispuestos a cambiarse.",
+      autor_es: "Informe de banca minorista 2026 de BCG",
+      autor_en: "BCG Retail Banking Report 2026"
+    },
+    preguntas_es: [
+      "¿Qué sabe la organización sobre los clientes que ya usan IA para tomar decisiones financieras, y cuánto valen para el negocio?",
+      "¿Cómo aprovecha la entidad la confianza que sus clientes tienen hoy en sus recomendaciones frente a las de herramientas de IA de uso general?",
+      "¿Qué tiempo, formación y autoridad tienen los asesores para atender a clientes que llegan informados por la IA?"
+    ],
+    preguntas_en: [
+      "What does the organization know about customers who already use AI to make financial decisions, and how much are they worth to the business?",
+      "How does the firm build on the trust customers place today in its recommendations compared with those of general-purpose AI tools?",
+      "What time, training and authority do advisors have to serve customers who arrive informed by AI?"
+    ],
+    implicancia_es: null,
+    implicancia_en: null,
+    lecturaEstado: "pendiente",
+    estado: "PUBLICADO",
+  },
+  {
+    id: "h-2026-12-ey-trabajo-ia",
+    industria: null,
+    tema: "ia_personas",
+    subtema: "Rediseño de roles y habilidades",
+    esEjemplo: false,
+    publicado: "2026-12-14",
+    fecha: "2026-12-09",
+    anio: "2026",
+    fuente: "EY",
+    estudio_es: "Work Reimagined 2026: rediseñar el trabajo para obtener el valor de la IA",
+    estudio_en: "Work Reimagined 2026: Reshaping work to achieve AI value",
+    link: "https://www.ey.com/en_gl/insights/workforce/work-reimagined-survey",
+    region_es: "Global (más de 70 países)",
+    region_en: "Global (more than 70 countries)",
+    hallazgo_es: "Solo 35% de los empleados ha visto rediseñar su trabajo junto con la IA",
+    hallazgo_en: "Only 35% of employees have seen their work redesigned alongside AI",
+    dato_clave_es: "Si bien 95% de los 21,500 empleados encuestados por EY ya usa IA en su trabajo, solo 35% ha visto rediseñar junto con la tecnología sus flujos de trabajo, es decir, la secuencia de tareas y responsabilidades. Para las organizaciones, esta brecha indica que el valor de la IA depende menos del acceso a las herramientas que de la forma en que se reorganiza el trabajo.",
+    dato_clave_en: "While 95% of the 21,500 employees surveyed by EY already use AI at work, only 35% have seen their workflows, that is, the sequence of tasks and responsibilities, redesigned alongside the technology. For organizations, this gap indicates that the value of AI depends less on access to tools than on how work is reorganized.",
+    contexto_es: "Estudio Work Reimagined 2026 de EY, elaborado por su práctica de consultoría de personas. Encuesta a 21,500 empleados de tiempo completo de 19 sectores y más de 70 países (50% colaboradores sin personal a cargo, 30% mandos medios y 20% líderes de negocio), complementada con entrevistas a líderes en octubre y noviembre de 2026. El informe no detalla los países. Trabajo de campo: agosto y septiembre de 2026. Publicación: 9 de diciembre de 2026.",
+    contexto_en: "EY's Work Reimagined 2026 study, prepared by its people consulting practice. Survey of 21,500 full-time employees in 19 sectors and more than 70 countries (50% individual contributors, 30% middle managers and 20% business leaders), complemented by interviews with leaders in October and November 2026. The report does not list the countries. Fieldwork: August and September 2026. Published: December 9, 2026.",
+    puntos_es: [
+      "**El uso de la IA ya es generalizado.** 95% de los empleados usa IA en su trabajo, frente a 88% en 2025, y el uso diario pasó de 23% en 2024 a 68% en 2026.",
+      "**El rediseño del trabajo va detrás del uso.** Solo 35% de los empleados ha visto rediseñar sus flujos de trabajo junto con la IA, mientras que 63% considera que ese rediseño es necesario para obtener todo su valor.",
+      "**El apoyo de la organización marca el resultado.** Los empleados con más confianza en la IA (el 18% que recibe más apoyo de su organización) son 8 veces más propensos a reportar un alto desempeño de su organización que los más cautelosos (el 19% con menos apoyo).",
+      "**El apoyo de los jefes y la seguridad para probar acompañan a los mejores resultados.** Los empleados con más confianza en la IA dedicaron una mediana de 83 horas a formarse en IA en el último año, frente a 5 horas de los más cautelosos. Además, son más de 10 veces más propensos a recibir un alto apoyo de sus jefes para desarrollar esas habilidades y 2.6 veces más propensos a sentir que es seguro asumir riesgos en su trabajo.",
+      "**El tiempo para aprender es escaso.** 68% de los empleados reconoce la importancia de seguir formándose en IA, pero solo la mitad dice tener tiempo suficiente para desarrollar sus habilidades.",
+      "**Los agentes de IA cambian la forma de aprender.** 54% de los empleados teme que delegar tareas en agentes de IA (sistemas que ejecutan tareas por sí solos) limite su oportunidad de aprender en el trabajo."
+    ],
+    puntos_en: [
+      "**AI use is now widespread.** 95% of employees use AI at work, up from 88% in 2025, and daily use rose from 23% in 2024 to 68% in 2026.",
+      "**Work redesign lags behind use.** Only 35% of employees have seen their workflows redesigned alongside AI, while 63% believe that redesign is needed to get its full value.",
+      "**Organizational support shapes results.** The most AI-confident employees (the 18% who receive the most support from their organization) are 8 times more likely to report high organizational performance than the most AI-cautious (the 19% with the least support).",
+      "**Managers' support and safety to experiment go hand in hand with better results.** AI-confident employees spent a median of 83 hours on AI training in the past year, compared with 5 hours for AI-cautious employees. They are also more than 10 times more likely to receive high support from their managers to build those skills and 2.6 times more likely to feel it is safe to take risks at work.",
+      "**Time to learn is scarce.** 68% of employees recognize the importance of continued AI training, but only half say they have enough time to develop their skills.",
+      "**AI agents change how people learn.** 54% of employees worry that handing tasks to AI agents (systems that carry out tasks on their own) will limit their chance to learn on the job."
+    ],
+    articulo_es: {
+      bajada: "Casi todos los empleados ya usan IA, pero pocas organizaciones rediseñan el trabajo para obtener su valor.",
+      parrafos: [
+        "El estudio Work Reimagined 2026 de EY muestra que la IA ya forma parte del trabajo diario. 95% de los 21,500 empleados encuestados en más de 70 países la usa, frente a 88% en 2025, y el uso diario pasó de 23% en 2024 a 68% en 2026. Sin embargo, esta adopción no viene acompañada de un cambio en la forma de trabajar.",
+        "Solo 35% de los empleados ha visto rediseñar sus flujos de trabajo junto con la IA, mientras que 63% considera que ese rediseño es necesario para obtener todo su valor. Es decir, la brecha no está en el acceso a la tecnología, sino en cómo se reorganizan las tareas y las responsabilidades alrededor de ella.",
+        "El estudio identifica qué distingue a quienes obtienen más de la IA. EY compara a los empleados con más confianza en la IA, el 18% que recibe más apoyo de su organización, con los más cautelosos, el 19% con menos apoyo. Los primeros son 8 veces más propensos a reportar un alto desempeño de su organización y dedicaron una mediana de 83 horas a formarse en IA, frente a 5 horas de los segundos. Además, tienen más de 10 veces más probabilidad de recibir un alto apoyo de sus jefes y 2.6 veces más de sentir que es seguro asumir riesgos.",
+        "El matiz está en el tiempo y en el aprendizaje. 68% de los empleados reconoce la importancia de seguir formándose en IA, pero solo la mitad dice tener tiempo suficiente para hacerlo. A esto se suma que 54% teme que delegar tareas en agentes de IA, sistemas que ejecutan tareas por sí solos, limite su oportunidad de aprender en el trabajo.",
+        "Para las organizaciones, lo que está en juego es el retorno de su inversión en IA. El informe plantea que la IA transformará el trabajo por diseño o por omisión, y los datos indican que el apoyo de los jefes, el tiempo para aprender y la seguridad para probar se asocian con los mejores resultados. Por ello, el desafío es pasar de entregar herramientas a rediseñar cómo se trabaja con ellas."
+      ]
+    },
+    articulo_en: {
+      bajada: "Almost all employees already use AI, but few organizations are redesigning work to capture its value.",
+      parrafos: [
+        "EY's Work Reimagined 2026 study shows that AI is already part of daily work. 95% of the 21,500 employees surveyed in more than 70 countries use it, up from 88% in 2025, and daily use rose from 23% in 2024 to 68% in 2026. However, this adoption has not been matched by a change in how people work.",
+        "Only 35% of employees have seen their workflows redesigned alongside AI, while 63% believe that redesign is needed to get its full value. In other words, the gap is not in access to the technology, but in how tasks and responsibilities are reorganized around it.",
+        "The study identifies what sets apart those who get the most out of AI. EY compares the most AI-confident employees, the 18% who receive the most support from their organization, with the most AI-cautious, the 19% with the least support. The former are 8 times more likely to report high organizational performance and spent a median of 83 hours on AI training, compared with 5 hours for the latter. They are also more than 10 times more likely to receive high support from their managers and 2.6 times more likely to feel it is safe to take risks.",
+        "The nuance lies in time and learning. 68% of employees recognize the importance of continued AI training, but only half say they have enough time to do it. In addition, 54% worry that handing tasks to AI agents, systems that carry out tasks on their own, will limit their chance to learn on the job.",
+        "For organizations, what is at stake is the return on their AI investment. The report argues that AI will reshape work either by design or by default, and the data indicate that managers' support, time to learn and safety to experiment are linked to the best results. The challenge, therefore, is to move from handing out tools to redesigning how work gets done with them."
+      ]
+    },
+    cita: {
+      original: "People don't learn in isolation. They learn within systems.",
+      traduccion_es: "Las personas no aprenden de forma aislada. Aprenden dentro de sistemas.",
+      autor_es: "Tiffany McDowell, socia de Consultoría de Personas, Ernst & Young LLP",
+      autor_en: "Tiffany McDowell, Principal, People Consulting, Ernst & Young LLP"
+    },
+    preguntas_es: [
+      "¿Qué procesos de la organización se rediseñaron junto con la IA y cuáles solo incorporaron herramientas nuevas?",
+      "¿Qué tiempo y qué apoyo de sus jefes tienen los equipos para desarrollar habilidades en IA?",
+      "¿Cómo se prepara a los equipos para supervisar el trabajo de los agentes de IA sin perder oportunidades de aprendizaje?"
+    ],
+    preguntas_en: [
+      "Which of the organization's processes were redesigned alongside AI, and which only added new tools?",
+      "What time and what support from their managers do teams have to build AI skills?",
+      "How are teams being prepared to oversee the work of AI agents without losing learning opportunities?"
     ],
     implicancia_es: null,
     implicancia_en: null,
