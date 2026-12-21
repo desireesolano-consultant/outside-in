@@ -3447,6 +3447,315 @@ const HALLAZGOS = [
     lecturaEstado: "pendiente",
     estado: "PUBLICADO",
   },
+  {
+    id: "h-2026-12-mckinsey-atencion-cliente-ia",
+    industria: null,
+    tema: "ia_personas",
+    subtema: "Rediseño de roles y habilidades",
+    esEjemplo: false,
+    publicado: "2026-12-21",
+    fecha: "2026-12-14",
+    anio: "2026",
+    fuente: "McKinsey & Company",
+    estudio_es: "Atención al cliente 2027: las organizaciones líderes se adelantan en el valor de los agentes de IA",
+    estudio_en: "State of Customer Care 2027: Leaders pull ahead in race to agentic value",
+    link: "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
+    region_es: "15 países (52% de Norteamérica, 26% de Europa y 16% de Asia-Pacífico)",
+    region_en: "15 countries (52% North America, 26% Europe and 16% Asia-Pacific)",
+    hallazgo_es: "64% de los ejecutivos de atención al cliente prevé que su personal de primera línea se reduzca",
+    hallazgo_en: "64% of customer care executives expect their frontline workforce to shrink",
+    dato_clave_es: "64% de los ejecutivos de atención al cliente encuestados por McKinsey prevé que su personal de primera línea se reduzca en los próximos tres a cinco años, pero solo 1 de cada 5 describe a su equipo como muy o totalmente preparado para una atención apoyada en la IA. Para las organizaciones, la brecha indica que se planifica un equipo más pequeño antes de preparar a las personas que seguirán atendiendo a los clientes.",
+    dato_clave_en: "64% of the 485 customer care executives surveyed by McKinsey expect their frontline workforce to shrink over the next three to five years, but only 1 in 5 describe their workforce as very or fully prepared for AI-enabled care. For organizations, the gap shows that a smaller team is being planned before the people who will keep serving customers are prepared.",
+    contexto_es: "Encuesta de McKinsey & Company a 485 ejecutivos de atención al cliente de siete industrias, entre ellas servicios financieros (bancos y aseguradoras), consumo masivo, salud, tecnología, telecomunicaciones y viajes, en 15 países: 52% de Norteamérica, 26% de Europa y 16% de Asia-Pacífico. El estudio compara a las organizaciones líderes (el 10% con la atención al cliente más madura) con las rezagadas (el 30% menos avanzado). Autores: Attila Bognár, Becca Kleinstein, Eric Buesing y Maximilian Haug. Trabajo de campo: julio y agosto de 2026. Publicación: 14 de diciembre de 2026.",
+    contexto_en: "McKinsey & Company survey of 485 customer care executives in seven industries, including financial services (banking and insurance), consumer goods, healthcare, technology, telecommunications and travel, across 15 countries: 52% North America, 26% Europe and 16% Asia-Pacific. The study compares leading organizations (the 10% with the most mature customer care) with laggards (the least advanced 30%). Authors: Attila Bognár, Becca Kleinstein, Eric Buesing and Maximilian Haug. Fieldwork: July and August 2026. Published: December 14, 2026.",
+    puntos_es: [
+      "**Se proyecta una primera línea más pequeña.** 64% de los ejecutivos de atención al cliente prevé que su personal de primera línea se reduzca en los próximos tres a cinco años.",
+      "**La preparación de los equipos no acompaña ese cambio.** Solo 1 de cada 5 ejecutivos describe a su equipo como muy o totalmente preparado para una atención apoyada en la IA, y solo 15% cuenta con una estrategia de talento alineada con las nuevas capacidades.",
+      "**El valor de la IA se frena por costos y por adopción.** Cuando la IA no genera el valor esperado, 45% de los ejecutivos lo atribuye a costos operativos mayores a lo previsto y 34%, a una adopción del personal más lenta o a dificultades del cambio organizacional.",
+      "**Los clientes todavía prefieren a una persona.** 57% de los ejecutivos señala que sus clientes prefieren ser atendidos por una persona, y 51% que no confían en que la IA resuelva su problema.",
+      "**Las organizaciones líderes escalan la IA.** 86% de los encuestados de organizaciones líderes reporta usar la IA a escala, es decir, en toda la operación y más allá de los pilotos, frente a 3% en las rezagadas.",
+      "**Y también invierten en sus jefes.** 76% de las organizaciones líderes reentrena a sus jefaturas de primera línea y, en promedio, reorientó un tercio de su presupuesto de formación a herramientas de apoyo, desarrollo de habilidades y acompañamiento."
+    ],
+    puntos_en: [
+      "**A smaller frontline is expected.** 64% of customer care executives expect their frontline workforce to shrink over the next three to five years.",
+      "**Workforce readiness is not keeping pace.** Only 1 in 5 executives describe their workforce as very or fully prepared for AI-enabled care, and only 15% have a talent strategy aligned with the new capabilities.",
+      "**Costs and adoption hold back AI value.** When AI does not deliver the expected value, 45% of executives attribute it to higher-than-expected operating costs and 34% to slower workforce adoption or organizational change.",
+      "**Customers still prefer a person.** 57% of executives say their customers prefer to interact with a person, and 51% say customers do not trust AI to resolve their issue.",
+      "**Leading organizations scale AI.** 86% of respondents at leading organizations report using AI at scale, meaning across the operation and beyond pilots, compared with 3% at laggards.",
+      "**They also invest in their managers.** 76% of leading organizations are reskilling their frontline managers, and on average they have shifted one-third of their training budgets toward agent-assist tools, upskilling and enablement."
+    ],
+    articulo_es: {
+      bajada: "Las áreas de atención al cliente planifican equipos de primera línea más pequeños con la IA, mientras que la preparación de las personas y la estrategia de talento avanzan más lento.",
+      parrafos: [
+        "El estudio State of Customer Care 2027 de McKinsey muestra que la IA ya redefine el tamaño de los equipos de atención al cliente. 64% de los 485 ejecutivos encuestados prevé que su personal de primera línea se reduzca en los próximos tres a cinco años. Sin embargo, solo 1 de cada 5 describe a su equipo como muy o totalmente preparado para una atención apoyada en la IA.",
+        "La brecha también aparece en la estrategia de talento. Solo 15% de los encuestados cuenta con una estrategia alineada con las capacidades que exigirá el nuevo modelo. Entre ellas, interpretar y cuestionar las recomendaciones de la IA, aplicar criterio y empatía, y liderar equipos que combinan personas y agentes de IA (sistemas que ejecutan tareas por sí solos). Además, 34% atribuye que el valor de la IA no se concrete a una adopción del personal más lenta de lo previsto o a dificultades del cambio organizacional.",
+        "El matiz está en los clientes. 57% de los ejecutivos señala que sus clientes prefieren ser atendidos por una persona y 51% que no confían en que la IA resuelva su problema. Es decir, la reducción de personal que se proyecta convive con una preferencia de los clientes por la atención humana.",
+        "Las organizaciones más avanzadas muestran otro camino. 86% de los encuestados de organizaciones líderes reporta usar la IA a escala, más allá de los pilotos, frente a 3% en las rezagadas. Además, invierten en las personas: 76% reentrena a sus jefaturas de primera línea y, en promedio, reorientó un tercio de su presupuesto de formación a herramientas de apoyo, desarrollo de habilidades y acompañamiento.",
+        "Para las organizaciones, el estudio plantea que reducir la primera línea no basta para capturar el valor de la IA. Según McKinsey, prepararse para este cambio exige repensar los roles de primera línea y de supervisión. Las empresas líderes invierten en las trayectorias de su personal antes de que la automatización llegue a escala. Por ello, la estrategia de talento pasa a ser parte del caso de negocio y no un paso posterior."
+      ]
+    },
+    articulo_en: {
+      bajada: "Customer care functions are planning smaller frontline teams with AI, while people's readiness and talent strategy are moving more slowly.",
+      parrafos: [
+        "McKinsey's State of Customer Care 2027 shows that AI is already redefining the size of customer care teams. 64% of the 485 executives surveyed expect their frontline workforce to shrink over the next three to five years. However, only 1 in 5 describe their workforce as very or fully prepared for AI-enabled care.",
+        "The gap also shows up in talent strategy. Only 15% of respondents have a strategy aligned with the capabilities the new model will require. These include interpreting and challenging AI recommendations, applying judgment and empathy, and leading teams that combine people and AI agents (systems that carry out tasks on their own). In addition, 34% attribute unrealized AI value to slower-than-expected workforce adoption or organizational change.",
+        "The nuance lies with customers. 57% of executives say their customers prefer to interact with a person, and 51% say customers do not trust AI to resolve their issue. In other words, the expected reduction in staff coexists with customers' preference for human service.",
+        "The most advanced organizations show a different path. 86% of respondents at leading organizations report using AI at scale, beyond pilots, compared with 3% at laggards. These organizations also invest in people: 76% are reskilling their frontline managers and, on average, they have shifted one-third of their training budgets toward agent-assist tools, upskilling and enablement.",
+        "For organizations, the study suggests that shrinking the frontline is not enough to capture the value of AI. According to McKinsey, preparing for this shift requires rethinking frontline and supervisory roles, and leading organizations invest in their people's career paths before automation reaches scale. As a result, talent strategy becomes part of the business case rather than a later step."
+      ]
+    },
+    cita: {
+      original: "Preparing for this shift requires organizations to fundamentally rethink both frontline and managerial roles.",
+      traduccion_es: "Prepararse para este cambio exige que las organizaciones repiensen a fondo tanto los roles de primera línea como los de supervisión.",
+      autor_es: "Informe State of Customer Care 2027, McKinsey & Company",
+      autor_en: "State of Customer Care 2027 report, McKinsey & Company"
+    },
+    preguntas_es: [
+      "¿Qué tareas de la atención al cliente asumirá la IA y cuáles seguirán a cargo de las personas en los próximos tres años?",
+      "¿Qué capacidades necesitarán los equipos de primera línea y sus jefes, y cómo se medirá su preparación?",
+      "¿Cómo se explicará a los equipos de atención al cliente qué cambia en su rol antes de modificar su tamaño?"
+    ],
+    preguntas_en: [
+      "Which customer care tasks will AI take on, and which will remain with people over the next three years?",
+      "What capabilities will frontline teams and their managers need, and how will their readiness be measured?",
+      "How will customer care teams be told what changes in their role before their size is adjusted?"
+    ],
+    implicancia_es: null,
+    implicancia_en: null,
+    lecturaEstado: "pendiente",
+    estado: "PUBLICADO",
+  },
+  {
+    id: "h-2026-12-gallup-jefes-comunicacion",
+    industria: null,
+    tema: "liderazgo_cultura",
+    subtema: "Comunicación interna",
+    esEjemplo: false,
+    publicado: "2026-12-21",
+    fecha: "2026-12-20",
+    anio: "2026",
+    fuente: "Gallup",
+    estudio_es: "Los jefes comunican menos de lo que creen",
+    estudio_en: "Managers Communicate Less Than They Think",
+    link: "https://www.gallup.com/workplace/717773/communicate-less-think.aspx",
+    region_es: "Estados Unidos",
+    region_en: "United States",
+    hallazgo_es: "44% de los jefes de equipo afirma comunicar con claridad las prioridades; solo 26% de los empleados lo percibe en su jefe",
+    hallazgo_en: "44% of managers say they clearly communicate priorities; only 26% of employees say the same of their manager",
+    dato_clave_es: "44% de los jefes de equipo en EE.UU. está totalmente de acuerdo en que comunica con claridad las prioridades de la empresa, frente a 26% de los empleados que lo dice de su propio jefe. Para las organizaciones, la brecha muestra que comunicar una prioridad no garantiza que el equipo la entienda, y que los jefes tienden a evaluar su gestión mejor de lo que la perciben sus equipos.",
+    dato_clave_en: "44% of U.S. managers strongly agree that they clearly communicate company priorities, compared with 26% of employees who say so about their own manager. For organizations, the gap shows that communicating a priority does not ensure the team understands it, and that managers tend to rate their management more favorably than their teams perceive it.",
+    contexto_es: "Análisis de Gallup basado en su medición trimestral de la fuerza laboral de Estados Unidos, a cargo de Megan Evans y Ryan Pendell, con análisis de Sangeeta Agrawal. Encuesta web a 21,648 adultos que trabajan en Estados Unidos, del Gallup Panel, una muestra probabilística ponderada según la población nacional; margen de error de ±0.9 puntos. Las respuestas de los jefes no se emparejan con las de sus propios equipos. Trabajo de campo: del 5 al 19 de agosto de 2026. Publicación: 20 de diciembre de 2026.",
+    contexto_en: "Gallup analysis based on its quarterly U.S. workforce measurement, by Megan Evans and Ryan Pendell, with analysis by Sangeeta Agrawal. Web survey of 21,648 adults working in the United States, drawn from the Gallup Panel, a probability-based sample weighted to the national population; margin of error of ±0.9 points. Managers' answers are not matched with those of their own teams. Fieldwork: August 5-19, 2026. Published: December 20, 2026.",
+    puntos_es: [
+      "**Los jefes se ven más efectivos de lo que los ven sus equipos.** En las cinco prácticas que mide Gallup, los jefes de equipo se dan una calificación más alta que la que reciben de los empleados; por ejemplo, 41% afirma ayudar a su equipo a fijar prioridades, frente a 19% de los empleados que lo reconoce en su jefe.",
+      "**Las prioridades de la empresa no llegan con la misma claridad.** 44% de los jefes de equipo está totalmente de acuerdo en que comunica con claridad las prioridades de la empresa, frente a 26% de los empleados.",
+      "**La cercanía también se percibe distinto.** 54% de los jefes afirma que su equipo puede acercarse a ellos con cualquier pregunta, frente a 41% de los empleados; además, 47% dice conocer los proyectos de su equipo, frente a 37% de los empleados que lo percibe en su jefe.",
+      "**La comunicación del liderazgo se valora menos en los roles con menos personal a cargo.** 27% de quienes lideran a otros jefes considera que el liderazgo de su organización comunica de manera efectiva, frente a 14% de los jefes de equipo y 15% de los colaboradores sin personal a cargo.",
+      "**La confianza sigue el mismo patrón.** 36% de quienes lideran a otros jefes confía en el liderazgo de su organización, frente a 18% de los jefes de equipo y 19% de los colaboradores sin personal a cargo.",
+      "**Menos empleados saben qué se espera de ellos.** 46% de los empleados en EE.UU. sabe qué se espera de él en el trabajo, frente a 61% en enero de 2015."
+    ],
+    puntos_en: [
+      "**Managers see themselves as more effective than their teams do.** Across the five practices Gallup measures, managers rate themselves more favorably than employees rate their managers; for example, 41% say they help their team set priorities, compared with 19% of employees who say so about their manager.",
+      "**Company priorities do not arrive with the same clarity.** 44% of managers strongly agree that they clearly communicate company priorities, compared with 26% of employees.",
+      "**Approachability is also perceived differently.** 54% of managers say their team can approach them with any question, compared with 41% of employees; in addition, 47% say they know their team's projects, compared with 37% of employees who say so about their manager.",
+      "**Leadership communication is rated lower in roles with fewer people reporting to them.** 27% of those who lead other managers consider their organization's leadership to communicate effectively, compared with 14% of managers and 15% of individual contributors.",
+      "**Trust follows the same pattern.** 36% of those who lead other managers trust their organization's leadership, compared with 18% of managers and 19% of individual contributors.",
+      "**Fewer employees know what is expected of them.** 46% of U.S. employees know what is expected of them at work, compared with 61% in January 2015."
+    ],
+    articulo_es: {
+      bajada: "Los jefes de equipo y quienes los lideran califican su comunicación mejor de lo que la perciben sus equipos, también cuando se trata de las prioridades de la empresa.",
+      parrafos: [
+        "Comunicar una prioridad no garantiza que el equipo la entienda. El análisis de Gallup sobre 21,648 trabajadores de Estados Unidos muestra que 44% de los jefes de equipo está totalmente de acuerdo en que comunica con claridad las prioridades de la empresa, mientras que solo 26% de los empleados lo dice de su propio jefe.",
+        "La brecha se repite en las cinco prácticas que mide el estudio. 41% de los jefes afirma ayudar a su equipo a fijar prioridades, frente a 19% de los empleados. Además, 54% de los jefes dice que su equipo puede acercarse con cualquier pregunta, frente a 41% de los empleados. Incluso en la rendición de cuentas, la práctica con la menor diferencia, la proporción es de 37% de los jefes frente a 31% de los empleados.",
+        "El matiz es que la brecha no se limita a los jefes de equipo. 27% de quienes lideran a otros jefes considera que el liderazgo de su organización comunica de manera efectiva, frente a 14% de los jefes de equipo y 15% de los colaboradores sin personal a cargo. Lo mismo ocurre con las prioridades: 31% de este grupo afirma que la alta dirección las define con claridad, frente a 18% de los jefes de equipo y 19% de los colaboradores.",
+        "Para el negocio, otro indicador apunta en la misma dirección: menos personas saben qué se espera de ellas. Hoy 46% de los empleados en Estados Unidos lo sabe, frente a 61% en enero de 2015. A esto se suma la confianza, que sigue el mismo patrón: 36% de quienes lideran a otros jefes confía en el liderazgo de su organización, frente a 18% de los jefes de equipo y 19% de los colaboradores.",
+        "Gallup advierte que los líderes y los jefes pueden asumir que sus equipos entienden las prioridades solo porque ya las comunicaron. Por ello, medir cómo se reciben los mensajes, y no solo si se enviaron, pasa a ser parte de la gestión del liderazgo."
+      ]
+    },
+    articulo_en: {
+      bajada: "Managers and those who lead them rate their communication more highly than their teams do, including when it comes to company priorities.",
+      parrafos: [
+        "Communicating a priority does not ensure the team understands it. Gallup's analysis of 21,648 U.S. workers shows that 44% of managers strongly agree that they clearly communicate company priorities, while only 26% of employees say so about their own manager.",
+        "The gap repeats across the five practices the study measures. 41% of managers say they help their team set priorities, compared with 19% of employees. Additionally, 54% of managers say their team can approach them with any question, compared with 41% of employees. Even in accountability, the practice with the smallest difference, the figures are 37% of managers versus 31% of employees.",
+        "The nuance is that the gap is not limited to managers. 27% of those who lead other managers consider their organization's leadership to communicate effectively, compared with 14% of managers and 15% of individual contributors. The same happens with priorities: 31% of those who lead other managers say senior leaders set them clearly, compared with 18% of managers and 19% of individual contributors.",
+        "For the business, another indicator points the same way: fewer people know what is expected of them. Today 46% of U.S. employees do, compared with 61% in January 2015. Trust follows the same pattern: 36% of those who lead other managers trust their organization's leadership, compared with 18% of managers and 19% of individual contributors.",
+        "Gallup warns that leaders and managers may assume their teams understand priorities simply because they have communicated them. As a result, measuring how messages are received, and not only whether they were sent, becomes part of the work of leadership."
+      ]
+    },
+    cita: {
+      original: "Leaders and managers may assume employees understand priorities simply because they have communicated them.",
+      traduccion_es: "Los líderes y los jefes pueden asumir que los empleados entienden las prioridades solo porque ya las comunicaron.",
+      autor_es: "Megan Evans y Ryan Pendell, Gallup (análisis sobre la comunicación de los jefes)",
+      autor_en: "Megan Evans and Ryan Pendell, Gallup (analysis of managers' communication)"
+    },
+    preguntas_es: [
+      "¿Cómo se verifica que las prioridades de la empresa llegan con claridad a cada equipo, y no solo que fueron comunicadas?",
+      "¿Qué información y qué espacios necesitan los jefes de equipo para traducir las prioridades en tareas concretas?",
+      "¿Qué indicadores permitirían comparar cómo evalúan los jefes su comunicación con cómo la perciben sus equipos?"
+    ],
+    preguntas_en: [
+      "How is it verified that company priorities reach each team clearly, and not only that they were communicated?",
+      "What information and forums do managers need to translate priorities into concrete tasks?",
+      "Which indicators would make it possible to compare how managers rate their communication with how their teams perceive it?"
+    ],
+    implicancia_es: null,
+    implicancia_en: null,
+    lecturaEstado: "pendiente",
+    estado: "PUBLICADO",
+  },
+  {
+    id: "h-2026-12-gallup-despidos-decisiones",
+    industria: null,
+    tema: "gestion_cambio",
+    subtema: "Gestión del cambio",
+    esEjemplo: false,
+    publicado: "2026-12-21",
+    fecha: "2026-12-15",
+    anio: "2026",
+    fuente: "Gallup",
+    estudio_es: "Los recortes del empleador, más que el mercado laboral, explican la preocupación por los despidos",
+    estudio_en: "Employer Cuts, More Than Job Market, Shape Layoff Concerns",
+    link: "https://www.gallup.com/workplace/717686/employer-cuts-job-market-shape-layoff-concerns.aspx",
+    region_es: "Estados Unidos",
+    region_en: "United States",
+    hallazgo_es: "Entre quienes perciben un mal mercado laboral, 62% de los que ven recortes en su empresa teme un despido",
+    hallazgo_en: "Among workers who see a tough job market, 62% of those seeing cuts at their employer fear a layoff",
+    dato_clave_es: "Entre los trabajadores de EE.UU. que ven un mal momento para conseguir un buen empleo, 62% de quienes dicen que su empresa está reduciendo personal teme ser despedido en los próximos 12 meses, frente a 25% de quienes trabajan en una empresa que mantiene su número de empleados y 20% en una que lo amplía. Para las organizaciones, el dato indica que la preocupación de los equipos responde sobre todo a lo que ven dentro de su propia empresa, y no solo al mercado laboral.",
+    dato_clave_en: "Among U.S. workers who see a bad time to find a quality job, 62% of those who say their employer is reducing its workforce are concerned about being laid off in the next 12 months, compared with 25% of those at an employer that is maintaining its headcount and 20% at one that is expanding. For organizations, the figure shows that teams' concern responds mainly to what they see inside their own company, not only to the job market.",
+    contexto_es: "Análisis de Gallup basado en su medición trimestral de la fuerza laboral de Estados Unidos, a cargo de Sabrina Yu y Sarah Elizabeth Hogenboom-Jones. Encuesta web a 21,648 adultos que trabajan en Estados Unidos, del Gallup Panel, una muestra probabilística ponderada según la población nacional; margen de error de ±0.9 puntos. Trabajo de campo: del 5 al 19 de agosto de 2026; las tendencias comparan mediciones trimestrales desde el primer trimestre de 2025. Publicación: 15 de diciembre de 2026.",
+    contexto_en: "Gallup analysis based on its quarterly U.S. workforce measurement, by Sabrina Yu and Sarah Elizabeth Hogenboom-Jones. Web survey of 21,648 adults working in the United States, drawn from the Gallup Panel, a probability-based sample weighted to the national population; margin of error of ±0.9 points. Fieldwork: August 5-19, 2026; trends compare quarterly measurements since the first quarter of 2025. Published: December 15, 2026.",
+    puntos_es: [
+      "**El mercado laboral se percibe más difícil.** 70% de los trabajadores considera que es un mal momento para conseguir un buen empleo, frente a 61% en el primer trimestre de 2025.",
+      "**El temor a un despido no crece al mismo ritmo.** 27% de los trabajadores teme ser despedido en los próximos 12 meses, una proporción que se mantuvo entre 27% y 30% durante todo el período.",
+      "**Lo que pesa es lo que ocurre dentro de la empresa.** Entre quienes ven un mal mercado laboral, 62% de los que dicen que su empresa reduce personal teme un despido, frente a 25% donde la empresa mantiene su número de empleados y 20% donde lo amplía.",
+      "**Los recortes se perciben menos que hace un año.** 17% de los trabajadores dice que su empresa está reduciendo personal, frente a un máximo de 23% en el tercer trimestre de 2025.",
+      "**Sentirse seguro no equivale a querer quedarse.** 51% de quienes ven un mal mercado y no temen un despido busca otro empleo o está atento a oportunidades, frente a 36% de quienes ven un buen mercado y tampoco temen un despido."
+    ],
+    puntos_en: [
+      "**The job market is perceived as tougher.** 70% of workers say it is a bad time to find a quality job, compared with 61% in the first quarter of 2025.",
+      "**Fear of layoffs is not rising at the same pace.** 27% of workers are concerned about being laid off in the next 12 months, a share that stayed between 27% and 30% throughout the period.",
+      "**What weighs most is what happens inside the company.** Among those who see a bad job market, 62% of those who say their employer is reducing its workforce fear a layoff, compared with 25% where the employer is maintaining its headcount and 20% where it is expanding.",
+      "**Cuts are perceived less than a year ago.** 17% of workers say their employer is reducing its workforce, down from a peak of 23% in the third quarter of 2025.",
+      "**Feeling secure is not the same as wanting to stay.** 51% of those who see a bad market and are not worried about layoffs are looking for another job or watching for opportunities, compared with 36% of those who see a good market and are not worried either."
+    ],
+    articulo_es: {
+      bajada: "La preocupación de los trabajadores por un despido depende más de las decisiones de su propia empresa que del mercado laboral, lo que pone en primer plano cómo se comunican esas decisiones.",
+      parrafos: [
+        "La percepción del mercado laboral en Estados Unidos empeoró, pero el temor a un despido no creció al mismo ritmo. Según el análisis de Gallup, 70% de los trabajadores considera que es un mal momento para conseguir un buen empleo, frente a 61% en el primer trimestre de 2025. Sin embargo, la proporción que teme ser despedido en los próximos 12 meses se mantuvo entre 27% y 30%.",
+        "La diferencia aparece dentro de cada organización. Entre quienes ven un mal mercado laboral, 62% de los que dicen que su empresa reduce personal teme un despido. La proporción baja a 25% cuando la empresa mantiene su número de empleados y a 20% cuando lo amplía. Gallup concluye que la preocupación de las personas está muy ligada a lo que ven en su propia organización.",
+        "El matiz es que sentirse seguro en el empleo no equivale a querer quedarse. 51% de quienes ven un mal mercado y no temen un despido busca otro empleo o está atento a oportunidades, frente a 36% de quienes ven un buen mercado y tampoco lo temen. Por ello, Gallup señala que el compromiso, el agotamiento y el bienestar son medidas importantes, más allá de la rotación.",
+        "Para las organizaciones que atraviesan reestructuraciones, el dato tiene una lectura directa: cada decisión sobre el número de empleados se convierte en un mensaje para todo el personal. Gallup subraya que una comunicación clara y precisa sobre esas decisiones es importante, dado que el temor de los equipos responde a lo que ocurre en su propia empresa.",
+        "En conjunto, el estudio muestra que la estabilidad percibida se juega dentro de la empresa: si bien el mercado laboral marca el contexto, el temor de los equipos se asocia sobre todo con lo que ven en su propia organización."
+      ]
+    },
+    articulo_en: {
+      bajada: "Employees' concern about their jobs depends more on their own employer's decisions than on the job market, which puts how those decisions are communicated front and center.",
+      parrafos: [
+        "Perceptions of the U.S. job market have worsened, but fear of layoffs has not grown at the same pace. According to Gallup's analysis, 70% of workers say it is a bad time to find a quality job, compared with 61% in the first quarter of 2025. However, the share concerned about being laid off in the next 12 months stayed between 27% and 30%.",
+        "The difference shows up inside each organization. Among those who see a bad job market, 62% of those who say their employer is reducing its workforce fear a layoff. The share falls to 25% when the employer is maintaining its headcount and to 20% when it is expanding. Gallup concludes that people's concern is closely tied to what they see in their own organization.",
+        "The nuance is that feeling secure in one's job is not the same as wanting to stay. 51% of those who see a bad market and are not worried about layoffs are looking for another job or watching for opportunities, compared with 36% of those who see a good market and are not worried either. For that reason, Gallup notes that engagement, burnout and thriving are important measures beyond turnover.",
+        "For organizations going through restructuring, the finding has a direct reading: every decision about headcount becomes a message to all staff. Gallup stresses that clear, accurate communication about those decisions is important, since teams' concern responds to what happens in their own company.",
+        "Taken together, the study shows that perceived stability is shaped inside the company: while the job market sets the context, teams' concern is tied mainly to what they see in their own organization."
+      ]
+    },
+    cita: {
+      original: "Clear, accurate communication about workforce decisions is important.",
+      traduccion_es: "Una comunicación clara y precisa sobre las decisiones que afectan al personal es importante.",
+      autor_es: "Sabrina Yu y Sarah Elizabeth Hogenboom-Jones, Gallup (análisis sobre la preocupación por los despidos)",
+      autor_en: "Sabrina Yu and Sarah Elizabeth Hogenboom-Jones, Gallup (analysis of layoff concerns)"
+    },
+    preguntas_es: [
+      "¿Cómo se comunican hoy las decisiones sobre el número de empleados, y qué información reciben los equipos que no se ven afectados?",
+      "¿Qué indicadores, además de la rotación, permiten saber si las personas se quedan por compromiso o por falta de alternativas?",
+      "¿Qué rol tienen los jefes de equipo en explicar las reestructuraciones a sus equipos, y con qué información cuentan para hacerlo?"
+    ],
+    preguntas_en: [
+      "How are headcount decisions communicated today, and what information do unaffected teams receive?",
+      "Which indicators, beyond turnover, show whether people stay out of commitment or for lack of alternatives?",
+      "What role do managers play in explaining restructuring to their teams, and what information do they have to do it?"
+    ],
+    implicancia_es: null,
+    implicancia_en: null,
+    lecturaEstado: "pendiente",
+    estado: "PUBLICADO",
+  },
+  {
+    id: "h-2026-12-kornferry-sucesion-ceo",
+    industria: null,
+    tema: "liderazgo_cultura",
+    subtema: "Liderazgo",
+    esEjemplo: false,
+    publicado: "2026-12-21",
+    archivo: true, // estudio de archivo: no lleva "Nuevo" ni encabeza la portada
+    fecha: "2026-07-20",
+    anio: "2026",
+    fuente: "Korn Ferry",
+    estudio_es: "Encuesta de CEO y directorios 2026: ¿listos o no?",
+    estudio_en: "Korn Ferry CEO & Board Survey 2026: Ready or Not",
+    link: "https://www.kornferry.com/insights/featured-topics/leadership-articles/ceo-and-board-survey",
+    region_es: "Estados Unidos (60%), Reino Unido (20%) y otros países de EMEA (20%)",
+    region_en: "United States (60%), United Kingdom (20%) and other EMEA countries (20%)",
+    hallazgo_es: "Solo 10% de los directorios afirma que el CEO que asume por primera vez ya cuenta con su plena confianza",
+    hallazgo_en: "Only 10% of boards say their first-time CEO already has their full trust",
+    dato_clave_es: "Si bien 83% de los directorios confía en la capacidad de liderazgo del CEO que asume el cargo por primera vez, solo 10% afirma que ya está plenamente conectado con el directorio y cuenta con su confianza. Para las organizaciones, la brecha muestra que una sucesión no termina con el nombramiento: la relación entre el directorio y el nuevo CEO todavía está por construirse.",
+    dato_clave_en: "While 83% of boards are confident in their first-time CEO's ability to lead, only 10% say this leader is already fully connected to and trusted by the board. For organizations, the gap shows that a succession does not end with the appointment: the relationship between the board and the new CEO is still to be built.",
+    contexto_es: "Segundo estudio anual de Korn Ferry sobre riesgos de directorios y CEO. Encuesta a 250 miembros de directorios y CEO, incluidos CEO que asumieron el cargo por primera vez, de siete industrias: 60% de Estados Unidos, 20% del Reino Unido y 20% de EMEA, en organizaciones de 1,000 a más de 20,000 empleados. Trabajo de campo: abril de 2026. Publicación: 20 de julio de 2026.",
+    contexto_en: "Korn Ferry's second annual study on board and CEO risk. Survey of 250 board directors and chief executives, including first-time CEOs, in seven industries: 60% in the United States, 20% in the United Kingdom and 20% in EMEA, at organizations with 1,000 to more than 20,000 employees. Fieldwork: April 2026. Published: July 20, 2026.",
+    puntos_es: [
+      "**La confianza en la capacidad no equivale a una relación consolidada.** 83% de los directorios confía en la capacidad de liderazgo de su nuevo CEO, pero solo 10% dice que ya está plenamente conectado con el directorio y cuenta con su confianza.",
+      "**Pocos directorios consideran sólida la preparación del nuevo CEO.** En promedio, solo 15% de los directorios considera que hizo un trabajo muy sólido al preparar al CEO que asumió el cargo por primera vez.",
+      "**Los directorios revisan sus decisiones con autocrítica.** 50% de los directorios afirma que fue demasiado conservador en su último nombramiento de CEO, y 69% reconoce que no reunió suficiente retroalimentación de 360 grados, es decir, la opinión de superiores, pares y equipos.",
+      "**La sucesión se concibe como un proceso, pero se revisa poco.** 60% de los directorios dice que la planificación de la sucesión funciona mejor como un proceso continuo, pero solo 17% revisa sus planes cada trimestre.",
+      "**Los nuevos CEO confían más en su preparación que sus directorios.** 49% de los CEO que asumen por primera vez confía en manejar los riesgos de la IA y la tecnología, frente a 30% de los miembros de directorio. En los desafíos futuros de talento y habilidades, la confianza es de 50% entre los CEO y de 38% entre los directorios."
+    ],
+    puntos_en: [
+      "**Confidence in ability is not the same as an established relationship.** 83% of boards are confident in their first-time CEO's ability to lead, but only 10% say the CEO is already fully connected to and trusted by the board.",
+      "**Few boards rate their preparation of new CEOs as strong.** On average, only 15% of boards believe they did a very strong job preparing their first-time CEO.",
+      "**Boards look back on their decisions self-critically.** 50% of boards say they played it too safe in their most recent CEO appointment, and 69% say they failed to gather enough 360-degree feedback, that is, input from superiors, peers and teams.",
+      "**Succession is seen as a process, but reviewed infrequently.** 60% of boards say succession planning works best as an ongoing process, but only 17% review succession plans quarterly.",
+      "**CEOs feel more prepared than their boards.** 49% of first-time CEOs are confident managing AI and technology risks, compared with 30% of board members. On future talent and skills challenges, confidence stands at 50% among CEOs and 38% among boards."
+    ],
+    articulo_es: {
+      bajada: "Los directorios confían en la capacidad de los nuevos CEO, pero la preparación y la relación de confianza que exige una sucesión todavía no están a la altura.",
+      parrafos: [
+        "La sucesión del CEO es una de las decisiones de mayor riesgo para un directorio, y la encuesta 2026 de Korn Ferry muestra que muchas transiciones comienzan sin una base sólida. Si bien 83% de los directorios confía en la capacidad de liderazgo del CEO que asume el cargo por primera vez, solo 10% afirma que ese CEO ya está plenamente conectado con el directorio y cuenta con su confianza.",
+        "A esa brecha se suma la preparación. En promedio, solo 15% de los directorios considera que hizo un trabajo muy sólido al preparar a su nuevo CEO. Además, 50% afirma que fue demasiado conservador en su último nombramiento y 69% reconoce que no reunió suficiente retroalimentación de 360 grados, es decir, la opinión de superiores, pares y equipos sobre el candidato.",
+        "El matiz está en cómo cada parte percibe la preparación. 49% de los CEO que asumen por primera vez confía en manejar los riesgos de la IA y la tecnología, frente a 30% de los miembros de directorio. En los desafíos futuros de talento y habilidades, la confianza es de 50% entre los CEO encuestados y de 38% entre los directorios.",
+        "Para las organizaciones, el riesgo es que el nuevo CEO tome el mando sin una relación de confianza consolidada con su directorio. Korn Ferry señala que es cada vez más frecuente que los nuevos CEO asuman en medio de un cambio organizacional importante. Si bien 60% de los directorios ve la sucesión como un proceso continuo, solo 17% revisa sus planes cada trimestre.",
+        "Leído en conjunto, el estudio plantea que una sucesión exitosa depende tanto de la elección como del acompañamiento de la transición. Para Korn Ferry, el directorio necesita conocer a la persona, y no solo su experiencia."
+      ]
+    },
+    articulo_en: {
+      bajada: "Boards are confident in new CEOs' ability, but the preparation and the relationship of trust that a succession requires are not yet where they need to be.",
+      parrafos: [
+        "CEO succession is one of a board's highest-risk decisions, and Korn Ferry's 2026 survey shows that many transitions start without a solid foundation. While 83% of boards are confident in their first-time CEO's ability to lead, only 10% say that CEO is already fully connected to and trusted by the board.",
+        "Preparation adds to that gap. On average, only 15% of boards believe they did a very strong job preparing their new CEO. In addition, 50% say they played it too safe in their most recent appointment, and 69% say they failed to gather enough 360-degree feedback, that is, input on the candidate from superiors, peers and teams.",
+        "The nuance lies in how each side perceives preparedness. 49% of first-time CEOs are confident managing AI and technology risks, compared with 30% of board members. On future talent and skills challenges, confidence stands at 50% among the CEOs surveyed and 38% among boards.",
+        "For organizations, the risk is that a new CEO takes charge without an established relationship of trust with the board. Korn Ferry notes that it is increasingly common for new CEOs to take the helm in the middle of major organizational change. While 60% of boards see succession as an ongoing process, only 17% review their plans quarterly.",
+        "Taken together, the study suggests that a successful succession depends as much on supporting the transition as on the choice itself. For Korn Ferry, the board needs to know the person, not just the experience."
+      ]
+    },
+    cita: {
+      original: "Boards need to know the person, not just the experience.",
+      traduccion_es: "Los directorios necesitan conocer a la persona, no solo su experiencia.",
+      autor_es: "Tierney Remick, vicepresidenta y colíder de Board & CEO Services, Korn Ferry",
+      autor_en: "Tierney Remick, Vice Chairman and Co-Leader, Board & CEO Services, Korn Ferry"
+    },
+    preguntas_es: [
+      "¿Cómo se prepara hoy al próximo CEO, y quién acompaña su transición durante el primer año?",
+      "¿Con qué frecuencia revisa el directorio los planes de sucesión, y qué información usa para hacerlo?",
+      "¿Cómo se construye la relación de confianza entre el directorio y un nuevo CEO que asume en medio de una transformación?"
+    ],
+    preguntas_en: [
+      "How is the next CEO being prepared today, and who supports their transition during the first year?",
+      "How often does the board review succession plans, and what information does it use to do so?",
+      "How is the relationship of trust between the board and a new CEO built when the CEO takes over in the middle of a transformation?"
+    ],
+    implicancia_es: null,
+    implicancia_en: null,
+    lecturaEstado: "pendiente",
+    estado: "PUBLICADO",
+  },
 ];
 
 

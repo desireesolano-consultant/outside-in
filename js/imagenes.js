@@ -61,6 +61,11 @@ const IMAGENES_POR_HALLAZGO = {
   "h-2026-12-kpmg-trabajadores-ia": { foto: "photo-1706466614149-5e04fd018a49", autor: "Neeqolah Creative Works" },
   "h-2026-12-bcg-banca-clientes-ia": { foto: "photo-1565347878134-064b9185ced8", autor: "Christian Wiediger" },
   "h-2026-12-ey-trabajo-ia": { foto: "photo-1738003667850-a2fb736e31b3", autor: "Shubham Dhage" },
+  // Fotos fijadas el 21-dic-2026.
+  "h-2026-12-mckinsey-atencion-cliente-ia": { foto: "photo-1677442135751-15e514d909f3", autor: "Steve A Johnson" },
+  "h-2026-12-gallup-jefes-comunicacion": { foto: "photo-1758518727653-5650fd9e146c", autor: "Vitaly Gariev" },
+  "h-2026-12-gallup-despidos-decisiones": { foto: "photo-1541746972996-4e0b0f43e02a", autor: "Mario Gogh" },
+  "h-2026-12-kornferry-sucesion-ceo": { foto: "photo-1522071820081-009f0129c71c", autor: "Annie Spratt" },
 };
 
 // Grupos de fotos por industria y por tema (para hallazgos nuevos).
@@ -136,6 +141,11 @@ const IMAGENES_POR_CATEGORIA = {
     { foto: "photo-1706466614149-5e04fd018a49", autor: "Neeqolah Creative Works" },
     { foto: "photo-1677442135751-15e514d909f3", autor: "Steve A Johnson" },
     { foto: "photo-1770169272345-9636d5ef2681", autor: "Zach M" },
+    // Sumadas el 21-dic-2026 (fotos gratuitas vistas en unsplash.com/s/photos/AI-at-work).
+    { foto: "photo-1758873268444-73528cd3ec93", autor: "Vitaly Gariev" },
+    { foto: "photo-1758876202877-30b2c505ad9d", autor: "Vitaly Gariev" },
+    { foto: "photo-1758873272739-701756d8c7e5", autor: "Vitaly Gariev" },
+    { foto: "photo-1758876203026-99a024dc43b9", autor: "Vitaly Gariev" },
   ],
   liderazgo_cultura: [
     { foto: "photo-1758691737543-09a1b2b715fa", autor: "Vitaly Gariev" },
