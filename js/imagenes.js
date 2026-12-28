@@ -66,6 +66,9 @@ const IMAGENES_POR_HALLAZGO = {
   "h-2026-12-gallup-jefes-comunicacion": { foto: "photo-1758518727653-5650fd9e146c", autor: "Vitaly Gariev" },
   "h-2026-12-gallup-despidos-decisiones": { foto: "photo-1541746972996-4e0b0f43e02a", autor: "Mario Gogh" },
   "h-2026-12-kornferry-sucesion-ceo": { foto: "photo-1522071820081-009f0129c71c", autor: "Annie Spratt" },
+  // Fotos fijadas el 28-dic-2026.
+  "h-2026-12-deloitte-life-sciences-ia": { foto: "photo-1576091160550-2173dba999ef", autor: "National Cancer Institute" },
+  "h-2026-12-wef-futuro-empleo": { foto: "photo-1770169272345-9636d5ef2681", autor: "Zach M" },
 };
 
 // Grupos de fotos por industria y por tema (para hallazgos nuevos).
