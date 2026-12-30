@@ -503,7 +503,7 @@ img{max-width:100%;display:block}
 .gigante-card .arriba span{background:none!important;color:var(--gris)!important;padding:0!important;border-radius:0!important;font:600 13px var(--x)!important}
 .gigante-card .arriba span:first-child{color:var(--gris)!important}
 /* Cruces: paneles que se abren (17-nov-2026, pedido por Desiree) */
-.paneles-c{display:flex;gap:16px;height:560px;margin-top:48px}
+.paneles-c{display:flex;gap:16px;height:620px;margin-top:48px}
 .panel-c{position:relative;flex:1;min-width:0;border-radius:28px;overflow:hidden;color:var(--blanco);text-decoration:none;background:var(--c1);transition:flex .7s cubic-bezier(.3,.7,.2,1)}
 .panel-c.abierto{flex:3.6}
 /* Colores sólidos (sin foto) y un brillo suave del color de acento en una esquina (17-nov-2026, pedido por Desiree) */
@@ -550,6 +550,14 @@ img{max-width:100%;display:block}
 .panel-c.k1 .num-c{color:var(--azul)}.panel-c.k2 .num-c{color:var(--naranja)}.panel-c.k3 .num-c{color:var(--naranja)}
 .panel-c.k1,.panel-c.k3{color:var(--negro)}
 .panel-c.k1 .info-c h3 span,.panel-c.k3 .info-c h3 span{color:var(--azul);opacity:1}
+/* Los cruces se muestran de a cuatro, para que cada panel tenga su espacio aunque se sumen más (29-dic-2026) */
+.nav-cruces{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin-top:22px}
+.nav-cruces[hidden],.mas-cruces[hidden]{display:none}
+.nav-cruces .cuenta-c{font:600 15px var(--x);margin-right:8px}
+.nav-cruces button{width:52px;height:52px;border-radius:50%;border:0;background:var(--negro);color:var(--blanco);font:700 19px var(--x);cursor:pointer;transition:background .25s,color .25s}
+.nav-cruces button:hover:not(:disabled){background:var(--blanco);color:var(--negro)}
+.nav-cruces button:disabled{opacity:.3;cursor:default}
+.mas-cruces{width:100%;margin-top:20px;padding:16px 22px;border-radius:999px;border:0;background:var(--blanco);color:var(--negro);font:700 15px var(--x);cursor:pointer}
 @media (max-width:900px){
  .paneles-c{flex-direction:column;height:auto}
  .panel-c{flex:none;height:96px;transition:height .6s cubic-bezier(.3,.7,.2,1)}
@@ -720,6 +728,8 @@ img{max-width:100%;display:block}
       <div class="sec-cab"><h2 class="palabra" data-numero="02">Cruces</h2>
       <p class="sub">Varios estudios, un mismo tema: en qué coinciden, en qué discrepan y qué significa para las organizaciones.</p></div>
       <div class="paneles-c" id="cruces-paneles"></div>
+      <div class="nav-cruces" id="cruces-nav" hidden><span class="cuenta-c" id="cruces-cuenta" aria-live="polite"></span><button type="button" id="cruces-izq">←</button><button type="button" id="cruces-der">→</button></div>
+      <button type="button" class="mas-cruces" id="cruces-mas" hidden></button>
       <p class="proximo">El próximo cruce de estudios ya está en preparación.</p>
     </div>
   </section>
@@ -1047,8 +1057,27 @@ img{max-width:100%;display:block}
     // Al abrir un panel, sus anillos se dibujan de cero hasta el porcentaje.
     const dibujar=p=>p.querySelectorAll('.anillo-c .valor').forEach(c=>{const t=c.getAttribute('stroke-dasharray');c.style.transition='none';c.style.strokeDashoffset=t;requestAnimationFrame(()=>requestAnimationFrame(()=>{c.style.transition='';c.style.strokeDashoffset=c.dataset.o;}));});
     const abrir=p=>{const ya=p.classList.contains('abierto');paneles.forEach(o=>o.classList.toggle('abierto',o===p));if(!ya)dibujar(p);};
-    if(paneles[0])dibujar(paneles[0]);
     const movil=window.matchMedia('(max-width:900px)'), quieto=window.matchMedia('(prefers-reduced-motion: reduce)');
+    // De a cuatro: en computadora, las flechas pasan a los anteriores; en celular, un botón muestra el resto.
+    const POR_VISTA=4,total=paneles.length,tope=Math.max(0,total-POR_VISTA);
+    const nav=document.getElementById('cruces-nav'),izq=document.getElementById('cruces-izq'),der=document.getElementById('cruces-der'),mas=document.getElementById('cruces-mas'),cuenta=document.getElementById('cruces-cuenta');
+    let desde=0,todos=false;
+    const visibles=()=>paneles.filter(p=>!p.hidden);
+    const mostrar=()=>{
+      paneles.forEach((p,i)=>{p.hidden=movil.matches?(!todos&&i>=POR_VISTA):(i<desde||i>=desde+POR_VISTA);});
+      nav.hidden=movil.matches||!tope;mas.hidden=!movil.matches||!tope||todos;
+      izq.disabled=desde===0;der.disabled=desde>=tope;
+      const a=desde+1,b=Math.min(total,desde+POR_VISTA);
+      cuenta.textContent=EN?`${a}–${b} of ${total} cross-reads`:`${a}–${b} de ${total} cruces`;
+      const v=visibles();if(!v.some(p=>p.classList.contains('abierto')))abrir(v[0]);
+    };
+    izq.setAttribute('aria-label',EN?'More recent cross-reads':'Cruces más recientes');der.setAttribute('aria-label',EN?'Earlier cross-reads':'Cruces anteriores');
+    mas.textContent=EN?`See ${tope} earlier cross-read${tope===1?'':'s'}`:(tope===1?'Ver 1 cruce anterior':`Ver ${tope} cruces anteriores`);
+    const mover=d=>{desde=Math.max(0,Math.min(tope,desde+d));paneles.forEach(p=>p.classList.remove('abierto'));mostrar();};
+    izq.addEventListener('click',()=>mover(-POR_VISTA));der.addEventListener('click',()=>mover(POR_VISTA));
+    mas.addEventListener('click',()=>{todos=true;mostrar();});
+    movil.addEventListener('change',mostrar);
+    mostrar();if(paneles[0])dibujar(paneles[0]);
     let tocando=false,k=0;
     paneles.forEach(p=>{
       p.addEventListener('mouseenter',()=>{if(movil.matches)return;tocando=true;abrir(p);});
@@ -1059,7 +1088,7 @@ img{max-width:100%;display:block}
       p.addEventListener('focus',()=>abrir(p));
       p.addEventListener('click',e=>{if(movil.matches&&!yaAbierto){e.preventDefault();abrir(p);}yaAbierto=true;});
     });
-    setInterval(()=>{if(tocando||movil.matches||quieto.matches||document.hidden||paneles.length<2)return;k=(paneles.findIndex(p=>p.classList.contains('abierto'))+1)%paneles.length;abrir(paneles[k]);},4500);
+    setInterval(()=>{if(tocando||movil.matches||quieto.matches||document.hidden)return;const v=visibles();if(v.length<2)return;k=(v.findIndex(p=>p.classList.contains('abierto'))+1)%v.length;abrir(v[k]);},4500);
   })();
 
   // Mi mirada: columnas de js/columnas.js. Si todavía no hay, se muestran las próximas por tema.
